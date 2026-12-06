@@ -61,9 +61,9 @@ Project.attributes={Project_name}
 
 # User class attributes and methods
 User_name: Property = Property(name="name", type=StringType, visibility="private")
-User_role: Property = Property(name="role", type=UserRole, visibility="private")
+User_isManager: Property = Property(name="isManager", type=BooleanType)
 User_m_editProject: Method = Method(name="editProject", parameters=[Parameter(name='project', type=Project)], type=AnyType, implementation_type=MethodImplementationType.NONE)
-User.attributes={User_name, User_role}
+User.attributes={User_isManager, User_name}
 User.methods={User_m_editProject}
 
 # Relationships
@@ -81,6 +81,17 @@ User_Project: BinaryAssociation = BinaryAssociation(
         Property(name="project", type=Project, multiplicity=Multiplicity(0, 9999))
     }
 )
+
+
+# OCL Constraints
+editProject_pre_1_1: Constraint = Constraint(
+    name="editProject_pre_1_1",
+    context=User,
+    expression="context User::editProject(project: Project) pre: self.isManager = true",
+    language="OCL",
+    description="Only users with the Manager role may edit a project."
+)
+User_m_editProject.add_pre(editProject_pre_1_1)
 
 # Domain Model
 domain_model = DomainModel(
@@ -123,314 +134,102 @@ from besser.utilities.buml_code_builder.common import (
 # Module: GUI_Module
 
 # Screen: wrapper
-wrapper = Screen(name="wrapper", description="HelloWorld", view_elements=set(), is_main_page=True, route_path="/helloworld", screen_size="Medium")
-wrapper.component_id = "page-helloworld-0"
-itpmx = Text(
-    name="itpmx",
+wrapper = Screen(name="wrapper", description="Appointment", view_elements=set(), is_main_page=True, route_path="/appointment", screen_size="Medium")
+wrapper.component_id = "page-appointment-3"
+iyr5v4 = Text(
+    name="iyr5v4",
     content="BESSER",
     description="Text element",
     styling=Styling(size=Size(font_size="24px", font_weight="bold", margin_top="0", margin_bottom="30px"), color=Color(color_palette="default")),
-    component_id="itpmx",
+    component_id="iyr5v4",
     tag_name="h2",
     display_order=0,
-    custom_attributes={"id": "itpmx"}
+    custom_attributes={"id": "iyr5v4"}
 )
-ijasp = Link(
-    name="ijasp",
-    description="Link element",
-    label="HelloWorld",
-    url="/helloworld",
-    styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="rgba(255,255,255,0.2)", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="ijasp",
-    tag_name="a",
-    display_order=0,
-    custom_attributes={"href": "/helloworld", "id": "ijasp"}
-)
-istti = Link(
-    name="istti",
-    description="Link element",
-    label="Appointment",
-    url="/appointment",
-    styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="istti",
-    tag_name="a",
-    display_order=1,
-    custom_attributes={"href": "/appointment", "id": "istti"}
-)
-itf8l = Link(
-    name="itf8l",
-    description="Link element",
-    label="Project",
-    url="/project",
-    styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="itf8l",
-    tag_name="a",
-    display_order=2,
-    custom_attributes={"href": "/project", "id": "itf8l"}
-)
-ilk0v = Link(
-    name="ilk0v",
-    description="Link element",
-    label="User",
-    url="/user",
-    styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="ilk0v",
-    tag_name="a",
-    display_order=3,
-    custom_attributes={"href": "/user", "id": "ilk0v"}
-)
-iusmj = ViewContainer(
-    name="iusmj",
-    description=" component",
-    view_elements={ijasp, istti, itf8l, ilk0v},
-    styling=Styling(position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")),
-    component_id="iusmj",
-    display_order=1,
-    custom_attributes={"id": "iusmj"}
-)
-iusmj_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")
-iusmj.layout = iusmj_layout
-i6uz2 = Text(
-    name="i6uz2",
-    content="© 2026 BESSER. All rights reserved.",
-    description="Text element",
-    styling=Styling(size=Size(font_size="11px", padding_top="20px", margin_top="auto"), position=Position(alignment=Alignment.CENTER), color=Color(opacity="0.8", color_palette="default", border_top="1px solid rgba(255,255,255,0.2)")),
-    component_id="i6uz2",
-    display_order=2,
-    custom_attributes={"id": "i6uz2"}
-)
-i8tkl = ViewContainer(
-    name="i8tkl",
-    description="nav container",
-    view_elements={itpmx, iusmj, i6uz2},
-    styling=Styling(size=Size(width="250px", padding="20px", unit_size=UnitSize.PIXELS), position=Position(display="flex", overflow_y="auto"), color=Color(background_color="linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)", text_color="white", color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_direction="column")),
-    component_id="i8tkl",
-    tag_name="nav",
-    display_order=0,
-    custom_attributes={"id": "i8tkl"}
-)
-i8tkl_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column")
-i8tkl.layout = i8tkl_layout
-ihltv = Text(
-    name="ihltv",
-    content="HelloWorld",
-    description="Text element",
-    styling=Styling(size=Size(font_size="32px", margin_top="0", margin_bottom="10px"), color=Color(text_color="#333", color_palette="default")),
-    component_id="ihltv",
-    tag_name="h1",
-    display_order=0,
-    custom_attributes={"id": "ihltv"}
-)
-idreg = Text(
-    name="idreg",
-    content="Manage HelloWorld data",
-    description="Text element",
-    styling=Styling(size=Size(margin_bottom="30px"), color=Color(text_color="#666", color_palette="default")),
-    component_id="idreg",
-    tag_name="p",
-    display_order=1,
-    custom_attributes={"id": "idreg"}
-)
-table_helloworld_0_col_0 = FieldColumn(label="Id", field=HelloWorld_id)
-table_helloworld_0_col_1 = FieldColumn(label="Name", field=HelloWorld_Name)
-table_helloworld_0 = Table(
-    name="table_helloworld_0",
-    title="HelloWorld List",
-    primary_color="#2c3e50",
-    show_header=True,
-    striped_rows=False,
-    show_pagination=True,
-    rows_per_page=5,
-    action_buttons=True,
-    columns=[table_helloworld_0_col_0, table_helloworld_0_col_1],
-    styling=Styling(color=Color(color_palette="default", primary_color="#2c3e50")),
-    component_id="table-helloworld-0",
-    display_order=2,
-    custom_attributes={"chart-color": "#2c3e50", "chart-title": "HelloWorld List", "data-source": "class_kjy9sn6ld_mw0vgnrg_m1e", "show-header": "true", "striped-rows": "false", "show-pagination": "true", "rows-per-page": "5", "action-buttons": "true", "columns": [{'field': 'id', 'label': 'Id', 'columnType': 'field', '_expanded': False}, {'field': 'Name', 'label': 'Name', 'columnType': 'field', '_expanded': False}], "id": "table-helloworld-0", "filter": ""}
-)
-table_helloworld_0_binding = None
-try:
-    table_helloworld_0_binding = build_data_binding(domain_model, "HelloWorld", name="HelloWorldDataBinding")
-except NameError:
-    pass
-table_helloworld_0.data_binding = table_helloworld_0_binding
-idt0f = Button(
-    name="idt0f",
-    description="Button component",
-    label="showHelloWorld",
-    buttonType=ButtonType.CustomizableButton,
-    actionType=ButtonActionType.RunMethod,
-    method_btn=HelloWorld_m_showHelloWorld,
-    instance_source="table-helloworld-0",
-    is_instance_method=True,
-    styling=Styling(size=Size(padding="6px 14px", font_size="13px", font_weight="600", text_decoration="none", letter_spacing="0.01em"), position=Position(display="inline-flex", cursor="pointer", transition="background 0.2s"), color=Color(background_color="linear-gradient(90deg, #2563eb 0%, #1e40af 100%)", text_color="#fff", color_palette="default", border_radius="4px", border="none", box_shadow="0 1px 4px rgba(37,99,235,0.10)"), layout=Layout(layout_type=LayoutType.FLEX, align_items="center")),
-    component_id="idt0f",
-    tag_name="button",
-    display_order=0,
-    css_classes=["action-button-component"],
-    custom_attributes={"type": "button", "data-button-label": "showHelloWorld", "data-action-type": "run-method", "data-method-class": "class_kjy9sn6ld_mw0vgnrg_m1e", "data-method": "method_zg5zggc0r_mw0vgnrg_d4h", "data-instance-source": "table-helloworld-0", "id": "idt0f"}
-)
-ijhpz = Button(
-    name="ijhpz",
-    description="Button component",
-    label="+ showCurrentTime",
-    buttonType=ButtonType.CustomizableButton,
-    actionType=ButtonActionType.RunMethod,
-    method_btn=HelloWorld_m_showCurrentTime,
-    instance_source="table-helloworld-0",
-    is_instance_method=True,
-    styling=Styling(size=Size(padding="6px 14px", font_size="13px", font_weight="600", text_decoration="none", letter_spacing="0.01em"), position=Position(display="inline-flex", cursor="pointer", transition="background 0.2s"), color=Color(background_color="linear-gradient(90deg, #2563eb 0%, #1e40af 100%)", text_color="#fff", color_palette="default", border_radius="4px", border="none", box_shadow="0 1px 4px rgba(37,99,235,0.10)"), layout=Layout(layout_type=LayoutType.FLEX, align_items="center")),
-    component_id="ijhpz",
-    tag_name="button",
-    display_order=1,
-    css_classes=["action-button-component"],
-    custom_attributes={"type": "button", "data-button-label": "+ showCurrentTime", "data-action-type": "run-method", "data-method-class": "class_kjy9sn6ld_mw0vgnrg_m1e", "data-method": "method_q42piav36_mw4zqmk6_srk", "data-instance-source": "table-helloworld-0", "id": "ijhpz"}
-)
-iw2ba = ViewContainer(
-    name="iw2ba",
-    description=" component",
-    view_elements={idt0f, ijhpz},
-    styling=Styling(size=Size(margin_top="20px"), position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_wrap="wrap", gap="10px")),
-    component_id="iw2ba",
-    display_order=3,
-    custom_attributes={"id": "iw2ba"}
-)
-iw2ba_layout = Layout(layout_type=LayoutType.FLEX, flex_wrap="wrap", gap="10px")
-iw2ba.layout = iw2ba_layout
-i7a7i = ViewContainer(
-    name="i7a7i",
-    description="main container",
-    view_elements={ihltv, idreg, table_helloworld_0, iw2ba},
-    styling=Styling(size=Size(padding="40px"), position=Position(overflow_y="auto"), color=Color(background_color="#f5f5f5", color_palette="default"), layout=Layout(flex="1")),
-    component_id="i7a7i",
-    tag_name="main",
-    display_order=1,
-    custom_attributes={"id": "i7a7i"}
-)
-i7a7i_layout = Layout(flex="1")
-i7a7i.layout = i7a7i_layout
-inyxn = ViewContainer(
-    name="inyxn",
-    description=" component",
-    view_elements={i8tkl, i7a7i},
-    styling=Styling(size=Size(height="100vh", font_family="Arial, sans-serif"), position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX)),
-    component_id="inyxn",
-    display_order=0,
-    custom_attributes={"id": "inyxn"}
-)
-inyxn_layout = Layout(layout_type=LayoutType.FLEX)
-inyxn.layout = inyxn_layout
-wrapper.view_elements = {inyxn}
-
-
-# Screen: wrapper_2
-wrapper_2 = Screen(name="wrapper_2", description="Appointment", view_elements=set(), route_path="/appointment", screen_size="Medium")
-wrapper_2.component_id = "page-appointment-3"
-it47kl = Text(
-    name="it47kl",
-    content="BESSER",
-    description="Text element",
-    styling=Styling(size=Size(font_size="24px", font_weight="bold", margin_top="0", margin_bottom="30px"), color=Color(color_palette="default")),
-    component_id="it47kl",
-    tag_name="h2",
-    display_order=0,
-    custom_attributes={"id": "it47kl"}
-)
-iunw7q = Link(
-    name="iunw7q",
-    description="Link element",
-    label="HelloWorld",
-    url="/helloworld",
-    styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="iunw7q",
-    tag_name="a",
-    display_order=0,
-    custom_attributes={"href": "/helloworld", "id": "iunw7q"}
-)
-irubdn = Link(
-    name="irubdn",
+irzqof = Link(
+    name="irzqof",
     description="Link element",
     label="Appointment",
     url="/appointment",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="rgba(255,255,255,0.2)", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="irubdn",
+    component_id="irzqof",
     tag_name="a",
-    display_order=1,
-    custom_attributes={"href": "/appointment", "id": "irubdn"}
+    display_order=0,
+    custom_attributes={"href": "/appointment", "id": "irzqof"}
 )
-iszvua = Link(
-    name="iszvua",
+iobrmw = Link(
+    name="iobrmw",
     description="Link element",
     label="Project",
     url="/project",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="iszvua",
+    component_id="iobrmw",
     tag_name="a",
-    display_order=2,
-    custom_attributes={"href": "/project", "id": "iszvua"}
+    display_order=1,
+    custom_attributes={"href": "/project", "id": "iobrmw"}
 )
-i8om83 = Link(
-    name="i8om83",
+i8rbqi = Link(
+    name="i8rbqi",
     description="Link element",
     label="User",
     url="/user",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="i8om83",
+    component_id="i8rbqi",
     tag_name="a",
-    display_order=3,
-    custom_attributes={"href": "/user", "id": "i8om83"}
+    display_order=2,
+    custom_attributes={"href": "/user", "id": "i8rbqi"}
 )
-ifa6w2 = ViewContainer(
-    name="ifa6w2",
+ia33ns = ViewContainer(
+    name="ia33ns",
     description=" component",
-    view_elements={iunw7q, irubdn, iszvua, i8om83},
+    view_elements={irzqof, iobrmw, i8rbqi},
     styling=Styling(position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")),
-    component_id="ifa6w2",
+    component_id="ia33ns",
     display_order=1,
-    custom_attributes={"id": "ifa6w2"}
+    custom_attributes={"id": "ia33ns"}
 )
-ifa6w2_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")
-ifa6w2.layout = ifa6w2_layout
-i1dvvh = Text(
-    name="i1dvvh",
+ia33ns_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")
+ia33ns.layout = ia33ns_layout
+iyuz1c = Text(
+    name="iyuz1c",
     content="© 2026 BESSER. All rights reserved.",
     description="Text element",
     styling=Styling(size=Size(font_size="11px", padding_top="20px", margin_top="auto"), position=Position(alignment=Alignment.CENTER), color=Color(opacity="0.8", color_palette="default", border_top="1px solid rgba(255,255,255,0.2)")),
-    component_id="i1dvvh",
+    component_id="iyuz1c",
     display_order=2,
-    custom_attributes={"id": "i1dvvh"}
+    custom_attributes={"id": "iyuz1c"}
 )
-irmslp = ViewContainer(
-    name="irmslp",
+i392pq = ViewContainer(
+    name="i392pq",
     description="nav container",
-    view_elements={it47kl, ifa6w2, i1dvvh},
+    view_elements={iyr5v4, ia33ns, iyuz1c},
     styling=Styling(size=Size(width="250px", padding="20px", unit_size=UnitSize.PIXELS), position=Position(display="flex", overflow_y="auto"), color=Color(background_color="linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)", text_color="white", color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_direction="column")),
-    component_id="irmslp",
+    component_id="i392pq",
     tag_name="nav",
     display_order=0,
-    custom_attributes={"id": "irmslp"}
+    custom_attributes={"id": "i392pq"}
 )
-irmslp_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column")
-irmslp.layout = irmslp_layout
-ikr5qk = Text(
-    name="ikr5qk",
+i392pq_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column")
+i392pq.layout = i392pq_layout
+i72o4l = Text(
+    name="i72o4l",
     content="Appointment",
     description="Text element",
     styling=Styling(size=Size(font_size="32px", margin_top="0", margin_bottom="10px"), color=Color(text_color="#333", color_palette="default")),
-    component_id="ikr5qk",
+    component_id="i72o4l",
     tag_name="h1",
     display_order=0,
-    custom_attributes={"id": "ikr5qk"}
+    custom_attributes={"id": "i72o4l"}
 )
-i33qyp = Text(
-    name="i33qyp",
+i14uya = Text(
+    name="i14uya",
     content="Manage Appointment data",
     description="Text element",
     styling=Styling(size=Size(margin_bottom="30px"), color=Color(text_color="#666", color_palette="default")),
-    component_id="i33qyp",
+    component_id="i14uya",
     tag_name="p",
     display_order=1,
-    custom_attributes={"id": "i33qyp"}
+    custom_attributes={"id": "i14uya"}
 )
 table_appointment_3_col_0 = FieldColumn(label="Name", field=Appointment_name)
 table_appointment_3_col_1 = FieldColumn(label="Description", field=Appointment_description)
@@ -461,140 +260,129 @@ try:
 except NameError:
     pass
 table_appointment_3.data_binding = table_appointment_3_binding
-it9qwy = ViewContainer(
-    name="it9qwy",
+i6nrxl = ViewContainer(
+    name="i6nrxl",
     description="main container",
-    view_elements={ikr5qk, i33qyp, table_appointment_3},
+    view_elements={i72o4l, i14uya, table_appointment_3},
     styling=Styling(size=Size(padding="40px"), position=Position(overflow_y="auto"), color=Color(background_color="#f5f5f5", color_palette="default"), layout=Layout(flex="1")),
-    component_id="it9qwy",
+    component_id="i6nrxl",
     tag_name="main",
     display_order=1,
-    custom_attributes={"id": "it9qwy"}
+    custom_attributes={"id": "i6nrxl"}
 )
-it9qwy_layout = Layout(flex="1")
-it9qwy.layout = it9qwy_layout
-i2tllx = ViewContainer(
-    name="i2tllx",
+i6nrxl_layout = Layout(flex="1")
+i6nrxl.layout = i6nrxl_layout
+ipw6az = ViewContainer(
+    name="ipw6az",
     description=" component",
-    view_elements={irmslp, it9qwy},
+    view_elements={i392pq, i6nrxl},
     styling=Styling(size=Size(height="100vh", font_family="Arial, sans-serif"), position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX)),
-    component_id="i2tllx",
+    component_id="ipw6az",
     display_order=0,
-    custom_attributes={"id": "i2tllx"}
+    custom_attributes={"id": "ipw6az"}
 )
-i2tllx_layout = Layout(layout_type=LayoutType.FLEX)
-i2tllx.layout = i2tllx_layout
-wrapper_2.view_elements = {i2tllx}
+ipw6az_layout = Layout(layout_type=LayoutType.FLEX)
+ipw6az.layout = ipw6az_layout
+wrapper.view_elements = {ipw6az}
 
 
-# Screen: wrapper_3
-wrapper_3 = Screen(name="wrapper_3", description="Project", view_elements=set(), route_path="/project", screen_size="Medium")
-wrapper_3.component_id = "page-project-4"
-iiucwf = Text(
-    name="iiucwf",
+# Screen: wrapper_2
+wrapper_2 = Screen(name="wrapper_2", description="Project", view_elements=set(), route_path="/project", screen_size="Medium")
+wrapper_2.component_id = "page-project-4"
+i1vr4y = Text(
+    name="i1vr4y",
     content="BESSER",
     description="Text element",
     styling=Styling(size=Size(font_size="24px", font_weight="bold", margin_top="0", margin_bottom="30px"), color=Color(color_palette="default")),
-    component_id="iiucwf",
+    component_id="i1vr4y",
     tag_name="h2",
     display_order=0,
-    custom_attributes={"id": "iiucwf"}
+    custom_attributes={"id": "i1vr4y"}
 )
-i0jeuy = Link(
-    name="i0jeuy",
-    description="Link element",
-    label="HelloWorld",
-    url="/helloworld",
-    styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="i0jeuy",
-    tag_name="a",
-    display_order=0,
-    custom_attributes={"href": "/helloworld", "id": "i0jeuy"}
-)
-iozjef = Link(
-    name="iozjef",
+i8cweo = Link(
+    name="i8cweo",
     description="Link element",
     label="Appointment",
     url="/appointment",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="iozjef",
+    component_id="i8cweo",
     tag_name="a",
-    display_order=1,
-    custom_attributes={"href": "/appointment", "id": "iozjef"}
+    display_order=0,
+    custom_attributes={"href": "/appointment", "id": "i8cweo"}
 )
-ieqmsb = Link(
-    name="ieqmsb",
+izx0xs = Link(
+    name="izx0xs",
     description="Link element",
     label="Project",
     url="/project",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="rgba(255,255,255,0.2)", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="ieqmsb",
+    component_id="izx0xs",
     tag_name="a",
-    display_order=2,
-    custom_attributes={"href": "/project", "id": "ieqmsb"}
+    display_order=1,
+    custom_attributes={"href": "/project", "id": "izx0xs"}
 )
-ioosnq = Link(
-    name="ioosnq",
+ibfn5d = Link(
+    name="ibfn5d",
     description="Link element",
     label="User",
     url="/user",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="ioosnq",
+    component_id="ibfn5d",
     tag_name="a",
-    display_order=3,
-    custom_attributes={"href": "/user", "id": "ioosnq"}
+    display_order=2,
+    custom_attributes={"href": "/user", "id": "ibfn5d"}
 )
-ir33ck = ViewContainer(
-    name="ir33ck",
+iuerig = ViewContainer(
+    name="iuerig",
     description=" component",
-    view_elements={i0jeuy, iozjef, ieqmsb, ioosnq},
+    view_elements={i8cweo, izx0xs, ibfn5d},
     styling=Styling(position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")),
-    component_id="ir33ck",
+    component_id="iuerig",
     display_order=1,
-    custom_attributes={"id": "ir33ck"}
+    custom_attributes={"id": "iuerig"}
 )
-ir33ck_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")
-ir33ck.layout = ir33ck_layout
-ivpbmu = Text(
-    name="ivpbmu",
+iuerig_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")
+iuerig.layout = iuerig_layout
+inmikd = Text(
+    name="inmikd",
     content="© 2026 BESSER. All rights reserved.",
     description="Text element",
     styling=Styling(size=Size(font_size="11px", padding_top="20px", margin_top="auto"), position=Position(alignment=Alignment.CENTER), color=Color(opacity="0.8", color_palette="default", border_top="1px solid rgba(255,255,255,0.2)")),
-    component_id="ivpbmu",
+    component_id="inmikd",
     display_order=2,
-    custom_attributes={"id": "ivpbmu"}
+    custom_attributes={"id": "inmikd"}
 )
-iytnrs = ViewContainer(
-    name="iytnrs",
+ii558l = ViewContainer(
+    name="ii558l",
     description="nav container",
-    view_elements={iiucwf, ir33ck, ivpbmu},
+    view_elements={i1vr4y, iuerig, inmikd},
     styling=Styling(size=Size(width="250px", padding="20px", unit_size=UnitSize.PIXELS), position=Position(display="flex", overflow_y="auto"), color=Color(background_color="linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)", text_color="white", color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_direction="column")),
-    component_id="iytnrs",
+    component_id="ii558l",
     tag_name="nav",
     display_order=0,
-    custom_attributes={"id": "iytnrs"}
+    custom_attributes={"id": "ii558l"}
 )
-iytnrs_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column")
-iytnrs.layout = iytnrs_layout
-iv89qw = Text(
-    name="iv89qw",
+ii558l_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column")
+ii558l.layout = ii558l_layout
+inic9f = Text(
+    name="inic9f",
     content="Project",
     description="Text element",
     styling=Styling(size=Size(font_size="32px", margin_top="0", margin_bottom="10px"), color=Color(text_color="#333", color_palette="default")),
-    component_id="iv89qw",
+    component_id="inic9f",
     tag_name="h1",
     display_order=0,
-    custom_attributes={"id": "iv89qw"}
+    custom_attributes={"id": "inic9f"}
 )
-id3r9u = Text(
-    name="id3r9u",
+iay198 = Text(
+    name="iay198",
     content="Manage Project data",
     description="Text element",
     styling=Styling(size=Size(margin_bottom="30px"), color=Color(text_color="#666", color_palette="default")),
-    component_id="id3r9u",
+    component_id="iay198",
     tag_name="p",
     display_order=1,
-    custom_attributes={"id": "id3r9u"}
+    custom_attributes={"id": "iay198"}
 )
 table_project_4_col_0 = FieldColumn(label="Name", field=Project_name)
 table_project_4_col_1_path = bind_association_end(domain_model, "appointment")
@@ -623,143 +411,132 @@ try:
 except NameError:
     pass
 table_project_4.data_binding = table_project_4_binding
-inzetw = ViewContainer(
-    name="inzetw",
+in6ngt = ViewContainer(
+    name="in6ngt",
     description="main container",
-    view_elements={iv89qw, id3r9u, table_project_4},
+    view_elements={inic9f, iay198, table_project_4},
     styling=Styling(size=Size(padding="40px"), position=Position(overflow_y="auto"), color=Color(background_color="#f5f5f5", color_palette="default"), layout=Layout(flex="1")),
-    component_id="inzetw",
+    component_id="in6ngt",
     tag_name="main",
     display_order=1,
-    custom_attributes={"id": "inzetw"}
+    custom_attributes={"id": "in6ngt"}
 )
-inzetw_layout = Layout(flex="1")
-inzetw.layout = inzetw_layout
-ikpqfd = ViewContainer(
-    name="ikpqfd",
+in6ngt_layout = Layout(flex="1")
+in6ngt.layout = in6ngt_layout
+imcoma = ViewContainer(
+    name="imcoma",
     description=" component",
-    view_elements={iytnrs, inzetw},
+    view_elements={ii558l, in6ngt},
     styling=Styling(size=Size(height="100vh", font_family="Arial, sans-serif"), position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX)),
-    component_id="ikpqfd",
+    component_id="imcoma",
     display_order=0,
-    custom_attributes={"id": "ikpqfd"}
+    custom_attributes={"id": "imcoma"}
 )
-ikpqfd_layout = Layout(layout_type=LayoutType.FLEX)
-ikpqfd.layout = ikpqfd_layout
-wrapper_3.view_elements = {ikpqfd}
+imcoma_layout = Layout(layout_type=LayoutType.FLEX)
+imcoma.layout = imcoma_layout
+wrapper_2.view_elements = {imcoma}
 
 
-# Screen: wrapper_4
-wrapper_4 = Screen(name="wrapper_4", description="User", view_elements=set(), route_path="/user", screen_size="Medium")
-wrapper_4.component_id = "page-user-5"
-imegjy = Text(
-    name="imegjy",
+# Screen: wrapper_3
+wrapper_3 = Screen(name="wrapper_3", description="User", view_elements=set(), route_path="/user", screen_size="Medium")
+wrapper_3.component_id = "page-user-5"
+icrdwn = Text(
+    name="icrdwn",
     content="BESSER",
     description="Text element",
     styling=Styling(size=Size(font_size="24px", font_weight="bold", margin_top="0", margin_bottom="30px"), color=Color(color_palette="default")),
-    component_id="imegjy",
+    component_id="icrdwn",
     tag_name="h2",
     display_order=0,
-    custom_attributes={"id": "imegjy"}
+    custom_attributes={"id": "icrdwn"}
 )
-ijqjph = Link(
-    name="ijqjph",
-    description="Link element",
-    label="HelloWorld",
-    url="/helloworld",
-    styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="ijqjph",
-    tag_name="a",
-    display_order=0,
-    custom_attributes={"href": "/helloworld", "id": "ijqjph"}
-)
-iq26vh = Link(
-    name="iq26vh",
+icptux = Link(
+    name="icptux",
     description="Link element",
     label="Appointment",
     url="/appointment",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="iq26vh",
+    component_id="icptux",
     tag_name="a",
-    display_order=1,
-    custom_attributes={"href": "/appointment", "id": "iq26vh"}
+    display_order=0,
+    custom_attributes={"href": "/appointment", "id": "icptux"}
 )
-ib4o2g = Link(
-    name="ib4o2g",
+icv4xa = Link(
+    name="icv4xa",
     description="Link element",
     label="Project",
     url="/project",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="transparent", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="ib4o2g",
+    component_id="icv4xa",
     tag_name="a",
-    display_order=2,
-    custom_attributes={"href": "/project", "id": "ib4o2g"}
+    display_order=1,
+    custom_attributes={"href": "/project", "id": "icv4xa"}
 )
-ivhlth = Link(
-    name="ivhlth",
+iavso1 = Link(
+    name="iavso1",
     description="Link element",
     label="User",
     url="/user",
     styling=Styling(size=Size(padding="10px 15px", text_decoration="none", margin_bottom="5px"), position=Position(display="block"), color=Color(background_color="rgba(255,255,255,0.2)", text_color="white", color_palette="default", border_radius="4px")),
-    component_id="ivhlth",
+    component_id="iavso1",
     tag_name="a",
-    display_order=3,
-    custom_attributes={"href": "/user", "id": "ivhlth"}
+    display_order=2,
+    custom_attributes={"href": "/user", "id": "iavso1"}
 )
-ijtogn = ViewContainer(
-    name="ijtogn",
+inu8v8 = ViewContainer(
+    name="inu8v8",
     description=" component",
-    view_elements={ijqjph, iq26vh, ib4o2g, ivhlth},
+    view_elements={icptux, icv4xa, iavso1},
     styling=Styling(position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")),
-    component_id="ijtogn",
+    component_id="inu8v8",
     display_order=1,
-    custom_attributes={"id": "ijtogn"}
+    custom_attributes={"id": "inu8v8"}
 )
-ijtogn_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")
-ijtogn.layout = ijtogn_layout
-ip956p = Text(
-    name="ip956p",
+inu8v8_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column", flex="1")
+inu8v8.layout = inu8v8_layout
+imo7oi = Text(
+    name="imo7oi",
     content="© 2026 BESSER. All rights reserved.",
     description="Text element",
     styling=Styling(size=Size(font_size="11px", padding_top="20px", margin_top="auto"), position=Position(alignment=Alignment.CENTER), color=Color(opacity="0.8", color_palette="default", border_top="1px solid rgba(255,255,255,0.2)")),
-    component_id="ip956p",
+    component_id="imo7oi",
     display_order=2,
-    custom_attributes={"id": "ip956p"}
+    custom_attributes={"id": "imo7oi"}
 )
-itvnpf = ViewContainer(
-    name="itvnpf",
+isqxgx = ViewContainer(
+    name="isqxgx",
     description="nav container",
-    view_elements={imegjy, ijtogn, ip956p},
+    view_elements={icrdwn, inu8v8, imo7oi},
     styling=Styling(size=Size(width="250px", padding="20px", unit_size=UnitSize.PIXELS), position=Position(display="flex", overflow_y="auto"), color=Color(background_color="linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)", text_color="white", color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_direction="column")),
-    component_id="itvnpf",
+    component_id="isqxgx",
     tag_name="nav",
     display_order=0,
-    custom_attributes={"id": "itvnpf"}
+    custom_attributes={"id": "isqxgx"}
 )
-itvnpf_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column")
-itvnpf.layout = itvnpf_layout
-ir8ocj = Text(
-    name="ir8ocj",
+isqxgx_layout = Layout(layout_type=LayoutType.FLEX, flex_direction="column")
+isqxgx.layout = isqxgx_layout
+i0l81h = Text(
+    name="i0l81h",
     content="User",
     description="Text element",
     styling=Styling(size=Size(font_size="32px", margin_top="0", margin_bottom="10px"), color=Color(text_color="#333", color_palette="default")),
-    component_id="ir8ocj",
+    component_id="i0l81h",
     tag_name="h1",
     display_order=0,
-    custom_attributes={"id": "ir8ocj"}
+    custom_attributes={"id": "i0l81h"}
 )
-ivuy2f = Text(
-    name="ivuy2f",
+io87lg = Text(
+    name="io87lg",
     content="Manage User data",
     description="Text element",
     styling=Styling(size=Size(margin_bottom="30px"), color=Color(text_color="#666", color_palette="default")),
-    component_id="ivuy2f",
+    component_id="io87lg",
     tag_name="p",
     display_order=1,
-    custom_attributes={"id": "ivuy2f"}
+    custom_attributes={"id": "io87lg"}
 )
 table_user_5_col_0 = FieldColumn(label="Name", field=User_name)
-table_user_5_col_1 = FieldColumn(label="Role", field=User_role)
+table_user_5_col_1 = FieldColumn(label="IsManager", field=User_isManager)
 table_user_5_col_2_path = bind_association_end(domain_model, "project")
 table_user_5_col_2 = LookupColumn(label="Project", path=table_user_5_col_2_path, field=Project_name)
 table_user_5 = Table(
@@ -776,7 +553,7 @@ table_user_5 = Table(
     component_id="table-user-5",
     display_order=2,
     css_classes=["has-data-binding"],
-    custom_attributes={"chart-color": "#2c3e50", "chart-title": "User List", "data-source": "class_n86tmatqd_mwrtel4b_c52", "show-header": "true", "striped-rows": "false", "show-pagination": "true", "rows-per-page": "5", "action-buttons": "true", "columns": [{'field': 'name', 'label': 'Name', 'columnType': 'field', '_expanded': False}, {'field': 'role', 'label': 'Role', 'columnType': 'field', '_expanded': False}, {'field': 'Project', 'label': 'Project', 'columnType': 'lookup', 'lookupEntity': 'class_xebn6s64u_mwrt3tm6_o9p', 'lookupField': 'name', '_expanded': False}], "id": "table-user-5", "filter": ""}
+    custom_attributes={"chart-color": "#2c3e50", "chart-title": "User List", "data-source": "class_n86tmatqd_mwrtel4b_c52", "show-header": "true", "striped-rows": "false", "show-pagination": "true", "rows-per-page": "5", "action-buttons": "true", "columns": [{'field': 'name', 'label': 'Name', 'columnType': 'field', '_expanded': False}, {'field': 'isManager', 'label': 'IsManager', 'columnType': 'field', '_expanded': False}, {'field': 'Project', 'label': 'Project', 'columnType': 'lookup', 'lookupEntity': 'class_xebn6s64u_mwrt3tm6_o9p', 'lookupField': 'name', '_expanded': False}], "id": "table-user-5", "filter": ""}
 )
 table_user_5_binding = None
 try:
@@ -784,8 +561,8 @@ try:
 except NameError:
     pass
 table_user_5.data_binding = table_user_5_binding
-i2w16z = Button(
-    name="i2w16z",
+i0nf81 = Button(
+    name="i0nf81",
     description="Button component",
     label="+ editProject",
     buttonType=ButtonType.CustomizableButton,
@@ -795,51 +572,51 @@ i2w16z = Button(
     is_instance_method=True,
     confirmation_message="Are you sure?",
     styling=Styling(size=Size(padding="6px 14px", font_size="13px", font_weight="600", text_decoration="none", letter_spacing="0.01em"), position=Position(display="inline-flex", cursor="pointer", transition="background 0.2s"), color=Color(background_color="linear-gradient(90deg, #2563eb 0%, #1e40af 100%)", text_color="#fff", color_palette="default", border_radius="4px", border="none", box_shadow="0 1px 4px rgba(37,99,235,0.10)"), layout=Layout(layout_type=LayoutType.FLEX, align_items="center")),
-    component_id="i2w16z",
+    component_id="i0nf81",
     tag_name="button",
     display_order=0,
     css_classes=["action-button-component"],
-    custom_attributes={"type": "button", "data-button-label": "+ editProject", "data-action-type": "run-method", "data-method-class": "class_n86tmatqd_mwrtel4b_c52", "data-method": "method_8j70capyv_mwrtel4b_oet", "data-instance-source": "table-user-5", "id": "i2w16z", "data-confirmation": "false", "data-confirmation-message": "Are you sure?", "button-label": "+ editProject", "data-method-name": "method_8j70capyv_mwrtel4b_oet"}
+    custom_attributes={"type": "button", "data-button-label": "+ editProject", "data-action-type": "run-method", "data-method-class": "class_n86tmatqd_mwrtel4b_c52", "data-method": "method_8j70capyv_mwrtel4b_oet", "data-instance-source": "table-user-5", "id": "i0nf81", "data-confirmation": "false", "data-confirmation-message": "Are you sure?", "button-label": "+ editProject", "data-method-name": "method_8j70capyv_mwrtel4b_oet"}
 )
-i873fg = ViewContainer(
-    name="i873fg",
+i1iqzv = ViewContainer(
+    name="i1iqzv",
     description=" component",
-    view_elements={i2w16z},
+    view_elements={i0nf81},
     styling=Styling(size=Size(margin_top="20px"), position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_wrap="wrap", gap="10px")),
-    component_id="i873fg",
+    component_id="i1iqzv",
     display_order=3,
-    custom_attributes={"id": "i873fg"}
+    custom_attributes={"id": "i1iqzv"}
 )
-i873fg_layout = Layout(layout_type=LayoutType.FLEX, flex_wrap="wrap", gap="10px")
-i873fg.layout = i873fg_layout
-ih32zl = ViewContainer(
-    name="ih32zl",
+i1iqzv_layout = Layout(layout_type=LayoutType.FLEX, flex_wrap="wrap", gap="10px")
+i1iqzv.layout = i1iqzv_layout
+ihp1yu = ViewContainer(
+    name="ihp1yu",
     description="main container",
-    view_elements={ir8ocj, ivuy2f, table_user_5, i873fg},
+    view_elements={i0l81h, io87lg, table_user_5, i1iqzv},
     styling=Styling(size=Size(padding="40px"), position=Position(overflow_y="auto"), color=Color(background_color="#f5f5f5", color_palette="default"), layout=Layout(flex="1")),
-    component_id="ih32zl",
+    component_id="ihp1yu",
     tag_name="main",
     display_order=1,
-    custom_attributes={"id": "ih32zl"}
+    custom_attributes={"id": "ihp1yu"}
 )
-ih32zl_layout = Layout(flex="1")
-ih32zl.layout = ih32zl_layout
-id0ihy = ViewContainer(
-    name="id0ihy",
+ihp1yu_layout = Layout(flex="1")
+ihp1yu.layout = ihp1yu_layout
+iagnzz = ViewContainer(
+    name="iagnzz",
     description=" component",
-    view_elements={itvnpf, ih32zl},
+    view_elements={isqxgx, ihp1yu},
     styling=Styling(size=Size(height="100vh", font_family="Arial, sans-serif"), position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX)),
-    component_id="id0ihy",
+    component_id="iagnzz",
     display_order=0,
-    custom_attributes={"id": "id0ihy"}
+    custom_attributes={"id": "iagnzz"}
 )
-id0ihy_layout = Layout(layout_type=LayoutType.FLEX)
-id0ihy.layout = id0ihy_layout
-wrapper_4.view_elements = {id0ihy}
+iagnzz_layout = Layout(layout_type=LayoutType.FLEX)
+iagnzz.layout = iagnzz_layout
+wrapper_3.view_elements = {iagnzz}
 
 gui_module = Module(
     name="GUI_Module",
-    screens={wrapper, wrapper_2, wrapper_3, wrapper_4}
+    screens={wrapper, wrapper_2, wrapper_3}
 )
 
 # GUI Model

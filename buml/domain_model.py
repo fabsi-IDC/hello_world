@@ -61,9 +61,9 @@ Project.attributes={Project_name}
 
 # User class attributes and methods
 User_name: Property = Property(name="name", type=StringType, visibility="private")
-User_role: Property = Property(name="role", type=UserRole, visibility="private")
+User_isManager: Property = Property(name="isManager", type=BooleanType)
 User_m_editProject: Method = Method(name="editProject", parameters=[Parameter(name='project', type=Project)], type=AnyType, implementation_type=MethodImplementationType.NONE)
-User.attributes={User_name, User_role}
+User.attributes={User_isManager, User_name}
 User.methods={User_m_editProject}
 
 # Relationships
@@ -81,6 +81,17 @@ User_Project: BinaryAssociation = BinaryAssociation(
         Property(name="project", type=Project, multiplicity=Multiplicity(0, 9999))
     }
 )
+
+
+# OCL Constraints
+editProject_pre_1_1: Constraint = Constraint(
+    name="editProject_pre_1_1",
+    context=User,
+    expression="context User::editProject(project: Project) pre: self.isManager = true",
+    language="OCL",
+    description="Only users with the Manager role may edit a project."
+)
+User_m_editProject.add_pre(editProject_pre_1_1)
 
 # Domain Model
 domain_model = DomainModel(
