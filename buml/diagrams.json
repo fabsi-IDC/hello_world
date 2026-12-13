@@ -31,8 +31,8 @@
             "version": "3.0.0",
             "type": "ClassDiagram",
             "size": {
-              "width": 1400,
-              "height": 940
+              "width": 1360,
+              "height": 1400
             },
             "interactive": {
               "elements": {},
@@ -196,8 +196,8 @@
                 "type": "Class",
                 "owner": null,
                 "bounds": {
-                  "x": 60,
-                  "y": 90,
+                  "x": 430,
+                  "y": 580,
                   "width": 160,
                   "height": 100
                 },
@@ -213,8 +213,8 @@
                 "type": "ClassAttribute",
                 "owner": "888ba94d-b774-4751-a7b4-b9065d249521",
                 "bounds": {
-                  "x": 60.5,
-                  "y": 130.5,
+                  "x": 430.5,
+                  "y": 620.5,
                   "width": 159,
                   "height": 30
                 },
@@ -236,8 +236,8 @@
                 "type": "ClassAttribute",
                 "owner": "888ba94d-b774-4751-a7b4-b9065d249521",
                 "bounds": {
-                  "x": 60.5,
-                  "y": 160.5,
+                  "x": 430.5,
+                  "y": 650.5,
                   "width": 159,
                   "height": 30
                 },
@@ -259,17 +259,19 @@
                 "type": "Class",
                 "owner": null,
                 "bounds": {
-                  "x": -500,
-                  "y": -410,
+                  "x": -470,
+                  "y": 140,
                   "width": 220,
-                  "height": 165
+                  "height": 225
                 },
                 "attributes": [
                   "attr_js697j64q_mwrsttyt_mcg",
+                  "b3b8c0fc-ed1d-4b9c-bc0e-f2a50d7ba981",
                   "attr_14j1w51bg_mwrsttyt_6c0",
                   "attr_e7pyj6777_mwrsttyt_3yn",
                   "attr_dt1aw7m65_mwrsttyt_kzk",
-                  "attr_w5bpht84e_mwrsttyt_zpi"
+                  "attr_w5bpht84e_mwrsttyt_zpi",
+                  "e83e1c16-2882-465f-af5c-0d2bcd6a6de5"
                 ],
                 "methods": []
               },
@@ -279,8 +281,8 @@
                 "type": "ClassAttribute",
                 "owner": "class_ypf6o2w6l_mwrsttyt_rxp",
                 "bounds": {
-                  "x": -499.5,
-                  "y": -369.5,
+                  "x": -469.5,
+                  "y": 180.5,
                   "width": 219,
                   "height": 25
                 },
@@ -296,14 +298,37 @@
                 "isId": false,
                 "isExternalId": false
               },
+              "b3b8c0fc-ed1d-4b9c-bc0e-f2a50d7ba981": {
+                "id": "b3b8c0fc-ed1d-4b9c-bc0e-f2a50d7ba981",
+                "name": "id",
+                "type": "ClassAttribute",
+                "owner": "class_ypf6o2w6l_mwrsttyt_rxp",
+                "bounds": {
+                  "x": -469.5,
+                  "y": 205.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
               "attr_14j1w51bg_mwrsttyt_6c0": {
                 "id": "attr_14j1w51bg_mwrsttyt_6c0",
                 "name": "description",
                 "type": "ClassAttribute",
                 "owner": "class_ypf6o2w6l_mwrsttyt_rxp",
                 "bounds": {
-                  "x": -499.5,
-                  "y": -344.5,
+                  "x": -469.5,
+                  "y": 235.5,
                   "width": 219,
                   "height": 25
                 },
@@ -325,14 +350,14 @@
                 "type": "ClassAttribute",
                 "owner": "class_ypf6o2w6l_mwrsttyt_rxp",
                 "bounds": {
-                  "x": -499.5,
-                  "y": -319.5,
+                  "x": -469.5,
+                  "y": 260.5,
                   "width": 219,
                   "height": 25
                 },
                 "code": "",
                 "visibility": "private",
-                "attributeType": "str",
+                "attributeType": "type",
                 "implementationType": "none",
                 "stateMachineId": "",
                 "quantumCircuitId": "",
@@ -344,12 +369,12 @@
               },
               "attr_dt1aw7m65_mwrsttyt_kzk": {
                 "id": "attr_dt1aw7m65_mwrsttyt_kzk",
-                "name": "startTime",
+                "name": "start",
                 "type": "ClassAttribute",
                 "owner": "class_ypf6o2w6l_mwrsttyt_rxp",
                 "bounds": {
-                  "x": -499.5,
-                  "y": -294.5,
+                  "x": -469.5,
+                  "y": 285.5,
                   "width": 219,
                   "height": 25
                 },
@@ -367,17 +392,40 @@
               },
               "attr_w5bpht84e_mwrsttyt_zpi": {
                 "id": "attr_w5bpht84e_mwrsttyt_zpi",
-                "name": "endTime",
+                "name": "end",
                 "type": "ClassAttribute",
                 "owner": "class_ypf6o2w6l_mwrsttyt_rxp",
                 "bounds": {
-                  "x": -499.5,
-                  "y": -269.5,
+                  "x": -469.5,
+                  "y": 310.5,
                   "width": 219,
                   "height": 25
                 },
                 "code": "",
                 "visibility": "private",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "e83e1c16-2882-465f-af5c-0d2bcd6a6de5": {
+                "id": "e83e1c16-2882-465f-af5c-0d2bcd6a6de5",
+                "name": "projectId",
+                "type": "ClassAttribute",
+                "owner": "class_ypf6o2w6l_mwrsttyt_rxp",
+                "bounds": {
+                  "x": -469.5,
+                  "y": 335.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
                 "attributeType": "str",
                 "implementationType": "none",
                 "stateMachineId": "",
@@ -394,29 +442,221 @@
                 "type": "Class",
                 "owner": null,
                 "bounds": {
-                  "x": 110,
-                  "y": -140,
+                  "x": -20,
+                  "y": -360,
                   "width": 220,
-                  "height": 65
+                  "height": 305
                 },
                 "attributes": [
-                  "attr_3hhxh62ac_mwrt3tm6_vnv"
+                  "attr_3hhxh62ac_mwrt3tm6_vnv",
+                  "2ea80859-6953-40a1-b9af-6a17d263db3f",
+                  "787b3d13-1e06-4928-a5e9-d5376e89eb1f",
+                  "dc6278f1-4bf1-4ec9-9f26-ecc6f40dc41a",
+                  "6c6213ae-4b50-4176-87c5-86919d739a53",
+                  "1cbd3838-2dd8-4e74-8f7e-2e26cd3ceff6",
+                  "92fa2025-bdbe-4b49-bb22-acba77da7d53",
+                  "adb723c3-cb81-451d-a099-e4662e339815",
+                  "472d9f68-16f0-43d6-bd35-68a2ea32dc35"
                 ],
                 "methods": []
               },
               "attr_3hhxh62ac_mwrt3tm6_vnv": {
                 "id": "attr_3hhxh62ac_mwrt3tm6_vnv",
-                "name": "name",
+                "name": "title",
                 "type": "ClassAttribute",
                 "owner": "class_xebn6s64u_mwrt3tm6_o9p",
                 "bounds": {
-                  "x": 110.5,
-                  "y": -99.5,
+                  "x": -19.5,
+                  "y": -319.5,
                   "width": 219,
                   "height": 25
                 },
                 "code": "",
                 "visibility": "private",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "2ea80859-6953-40a1-b9af-6a17d263db3f": {
+                "id": "2ea80859-6953-40a1-b9af-6a17d263db3f",
+                "name": "id",
+                "type": "ClassAttribute",
+                "owner": "class_xebn6s64u_mwrt3tm6_o9p",
+                "bounds": {
+                  "x": -19.5,
+                  "y": -294.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "787b3d13-1e06-4928-a5e9-d5376e89eb1f": {
+                "id": "787b3d13-1e06-4928-a5e9-d5376e89eb1f",
+                "name": "description",
+                "type": "ClassAttribute",
+                "owner": "class_xebn6s64u_mwrt3tm6_o9p",
+                "bounds": {
+                  "x": -19.5,
+                  "y": -264.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "dc6278f1-4bf1-4ec9-9f26-ecc6f40dc41a": {
+                "id": "dc6278f1-4bf1-4ec9-9f26-ecc6f40dc41a",
+                "name": "project_type",
+                "type": "ClassAttribute",
+                "owner": "class_xebn6s64u_mwrt3tm6_o9p",
+                "bounds": {
+                  "x": -19.5,
+                  "y": -234.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "6c6213ae-4b50-4176-87c5-86919d739a53": {
+                "id": "6c6213ae-4b50-4176-87c5-86919d739a53",
+                "name": "start_date",
+                "type": "ClassAttribute",
+                "owner": "class_xebn6s64u_mwrt3tm6_o9p",
+                "bounds": {
+                  "x": -19.5,
+                  "y": -204.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "1cbd3838-2dd8-4e74-8f7e-2e26cd3ceff6": {
+                "id": "1cbd3838-2dd8-4e74-8f7e-2e26cd3ceff6",
+                "name": "deadline",
+                "type": "ClassAttribute",
+                "owner": "class_xebn6s64u_mwrt3tm6_o9p",
+                "bounds": {
+                  "x": -19.5,
+                  "y": -174.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "92fa2025-bdbe-4b49-bb22-acba77da7d53": {
+                "id": "92fa2025-bdbe-4b49-bb22-acba77da7d53",
+                "name": "status",
+                "type": "ClassAttribute",
+                "owner": "class_xebn6s64u_mwrt3tm6_o9p",
+                "bounds": {
+                  "x": -19.5,
+                  "y": -144.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "adb723c3-cb81-451d-a099-e4662e339815": {
+                "id": "adb723c3-cb81-451d-a099-e4662e339815",
+                "name": "createdAt",
+                "type": "ClassAttribute",
+                "owner": "class_xebn6s64u_mwrt3tm6_o9p",
+                "bounds": {
+                  "x": -19.5,
+                  "y": -114.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "472d9f68-16f0-43d6-bd35-68a2ea32dc35": {
+                "id": "472d9f68-16f0-43d6-bd35-68a2ea32dc35",
+                "name": "updatedAt",
+                "type": "ClassAttribute",
+                "owner": "class_xebn6s64u_mwrt3tm6_o9p",
+                "bounds": {
+                  "x": -19.5,
+                  "y": -84.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
                 "attributeType": "str",
                 "implementationType": "none",
                 "stateMachineId": "",
@@ -433,27 +673,35 @@
                 "type": "Class",
                 "owner": null,
                 "bounds": {
-                  "x": 130,
-                  "y": -370,
+                  "x": 20,
+                  "y": 250,
                   "width": 220,
-                  "height": 120
+                  "height": 360
                 },
                 "attributes": [
                   "attr_dnwef83qi_mwrtel4b_eyk",
-                  "18aa95cc-30cd-499c-bc39-3019d849af35"
+                  "1562102d-1a9e-408e-b0f2-26661ffd9894",
+                  "34b3c58a-50e6-4c47-abe6-f49f038098f3",
+                  "222ee8b0-1899-4bb8-ac4e-002c983cedae",
+                  "9b6b55e3-d94a-4c2c-873c-62df0682bc8e",
+                  "04dc7b8b-8939-4db5-a676-1c3c4a557669",
+                  "a04f29f5-a5a1-48ad-83c9-f4192c6255dc",
+                  "8d278b7c-e765-430d-b99c-f400ec585dfc",
+                  "eadd7eb5-c7e5-4411-9dc1-42562eb66ddf"
                 ],
                 "methods": [
-                  "method_8j70capyv_mwrtel4b_oet"
+                  "method_8j70capyv_mwrtel4b_oet",
+                  "5efe041a-35ed-40e9-980a-44987b33b265"
                 ]
               },
               "attr_dnwef83qi_mwrtel4b_eyk": {
                 "id": "attr_dnwef83qi_mwrtel4b_eyk",
-                "name": "name",
+                "name": "username",
                 "type": "ClassAttribute",
                 "owner": "class_n86tmatqd_mwrtel4b_c52",
                 "bounds": {
-                  "x": 130.5,
-                  "y": -329.5,
+                  "x": 20.5,
+                  "y": 290.5,
                   "width": 219,
                   "height": 25
                 },
@@ -469,14 +717,175 @@
                 "isId": false,
                 "isExternalId": false
               },
-              "18aa95cc-30cd-499c-bc39-3019d849af35": {
-                "id": "18aa95cc-30cd-499c-bc39-3019d849af35",
-                "name": "isManager",
+              "1562102d-1a9e-408e-b0f2-26661ffd9894": {
+                "id": "1562102d-1a9e-408e-b0f2-26661ffd9894",
+                "name": "id",
                 "type": "ClassAttribute",
                 "owner": "class_n86tmatqd_mwrtel4b_c52",
                 "bounds": {
-                  "x": 130.5,
-                  "y": -304.5,
+                  "x": 20.5,
+                  "y": 315.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "34b3c58a-50e6-4c47-abe6-f49f038098f3": {
+                "id": "34b3c58a-50e6-4c47-abe6-f49f038098f3",
+                "name": "email",
+                "type": "ClassAttribute",
+                "owner": "class_n86tmatqd_mwrtel4b_c52",
+                "bounds": {
+                  "x": 20.5,
+                  "y": 345.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "222ee8b0-1899-4bb8-ac4e-002c983cedae": {
+                "id": "222ee8b0-1899-4bb8-ac4e-002c983cedae",
+                "name": "firstName",
+                "type": "ClassAttribute",
+                "owner": "class_n86tmatqd_mwrtel4b_c52",
+                "bounds": {
+                  "x": 20.5,
+                  "y": 375.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "9b6b55e3-d94a-4c2c-873c-62df0682bc8e": {
+                "id": "9b6b55e3-d94a-4c2c-873c-62df0682bc8e",
+                "name": "lastName",
+                "type": "ClassAttribute",
+                "owner": "class_n86tmatqd_mwrtel4b_c52",
+                "bounds": {
+                  "x": 20.5,
+                  "y": 405.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "04dc7b8b-8939-4db5-a676-1c3c4a557669": {
+                "id": "04dc7b8b-8939-4db5-a676-1c3c4a557669",
+                "name": "studentId",
+                "type": "ClassAttribute",
+                "owner": "class_n86tmatqd_mwrtel4b_c52",
+                "bounds": {
+                  "x": 20.5,
+                  "y": 435.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "a04f29f5-a5a1-48ad-83c9-f4192c6255dc": {
+                "id": "a04f29f5-a5a1-48ad-83c9-f4192c6255dc",
+                "name": "degreeProgram",
+                "type": "ClassAttribute",
+                "owner": "class_n86tmatqd_mwrtel4b_c52",
+                "bounds": {
+                  "x": 20.5,
+                  "y": 465.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "8d278b7c-e765-430d-b99c-f400ec585dfc": {
+                "id": "8d278b7c-e765-430d-b99c-f400ec585dfc",
+                "name": "examinationRegulations",
+                "type": "ClassAttribute",
+                "owner": "class_n86tmatqd_mwrtel4b_c52",
+                "bounds": {
+                  "x": 20.5,
+                  "y": 495.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "eadd7eb5-c7e5-4411-9dc1-42562eb66ddf": {
+                "id": "eadd7eb5-c7e5-4411-9dc1-42562eb66ddf",
+                "name": "anonymized",
+                "type": "ClassAttribute",
+                "owner": "class_n86tmatqd_mwrtel4b_c52",
+                "bounds": {
+                  "x": 20.5,
+                  "y": 525.5,
                   "width": 219,
                   "height": 30
                 },
@@ -498,14 +907,37 @@
                 "type": "ClassMethod",
                 "owner": "class_n86tmatqd_mwrtel4b_c52",
                 "bounds": {
-                  "x": 130.5,
-                  "y": -274.5,
+                  "x": 20.5,
+                  "y": 555.5,
                   "width": 219,
                   "height": 25
                 },
                 "code": "",
                 "visibility": "public",
                 "attributeType": "any",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "5efe041a-35ed-40e9-980a-44987b33b265": {
+                "id": "5efe041a-35ed-40e9-980a-44987b33b265",
+                "name": "+ createProject()",
+                "type": "ClassMethod",
+                "owner": "class_n86tmatqd_mwrtel4b_c52",
+                "bounds": {
+                  "x": 20.5,
+                  "y": 580.5,
+                  "width": 219,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
                 "implementationType": "none",
                 "stateMachineId": "",
                 "quantumCircuitId": "",
@@ -584,165 +1016,574 @@
                 "type": "ClassOCLConstraint",
                 "owner": null,
                 "bounds": {
-                  "x": 440,
-                  "y": -450,
+                  "x": 390,
+                  "y": 150,
                   "width": 240,
                   "height": 80
                 },
                 "description": "Only users with the Manager role may edit a project.",
                 "constraint": "context User::editProject(project: Project) pre: self.isManager = true"
+              },
+              "f5f63b8b-94c4-4402-805c-774a69e98558": {
+                "id": "f5f63b8b-94c4-4402-805c-774a69e98558",
+                "name": "Inventation",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -220,
+                  "y": 310,
+                  "width": 160,
+                  "height": 190
+                },
+                "attributes": [
+                  "18285739-dde4-4712-8c1b-1b05a2ac1e9b",
+                  "42610542-9b9f-4ce5-9cbe-c1d6cb3b2dbe",
+                  "02e23952-2b25-4d96-8766-0dd052af7410",
+                  "45d13567-9fa5-47e9-9fb4-8f864d0be2e6",
+                  "60feec2f-9bc8-483c-b304-c7846544d75b"
+                ],
+                "methods": []
+              },
+              "18285739-dde4-4712-8c1b-1b05a2ac1e9b": {
+                "id": "18285739-dde4-4712-8c1b-1b05a2ac1e9b",
+                "name": "id",
+                "type": "ClassAttribute",
+                "owner": "f5f63b8b-94c4-4402-805c-774a69e98558",
+                "bounds": {
+                  "x": -219.5,
+                  "y": 350.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "42610542-9b9f-4ce5-9cbe-c1d6cb3b2dbe": {
+                "id": "42610542-9b9f-4ce5-9cbe-c1d6cb3b2dbe",
+                "name": "email",
+                "type": "ClassAttribute",
+                "owner": "f5f63b8b-94c4-4402-805c-774a69e98558",
+                "bounds": {
+                  "x": -219.5,
+                  "y": 380.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "02e23952-2b25-4d96-8766-0dd052af7410": {
+                "id": "02e23952-2b25-4d96-8766-0dd052af7410",
+                "name": "projectId",
+                "type": "ClassAttribute",
+                "owner": "f5f63b8b-94c4-4402-805c-774a69e98558",
+                "bounds": {
+                  "x": -219.5,
+                  "y": 410.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "45d13567-9fa5-47e9-9fb4-8f864d0be2e6": {
+                "id": "45d13567-9fa5-47e9-9fb4-8f864d0be2e6",
+                "name": "status",
+                "type": "ClassAttribute",
+                "owner": "f5f63b8b-94c4-4402-805c-774a69e98558",
+                "bounds": {
+                  "x": -219.5,
+                  "y": 440.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "60feec2f-9bc8-483c-b304-c7846544d75b": {
+                "id": "60feec2f-9bc8-483c-b304-c7846544d75b",
+                "name": "expiresAt",
+                "type": "ClassAttribute",
+                "owner": "f5f63b8b-94c4-4402-805c-774a69e98558",
+                "bounds": {
+                  "x": -219.5,
+                  "y": 470.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "86b57c4c-2f54-4c5a-b1ab-4a59903f8a77": {
+                "id": "86b57c4c-2f54-4c5a-b1ab-4a59903f8a77",
+                "name": "ProjectMember",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": 350,
+                  "y": 380,
+                  "width": 160,
+                  "height": 130
+                },
+                "attributes": [
+                  "b9743e1e-f9a2-412c-b600-41d26f87a71c",
+                  "5857e4e0-04c5-4f0d-849b-ca6d7553b6e4",
+                  "088d28f7-e9de-47c1-98fe-e5884268338e"
+                ],
+                "methods": []
+              },
+              "b9743e1e-f9a2-412c-b600-41d26f87a71c": {
+                "id": "b9743e1e-f9a2-412c-b600-41d26f87a71c",
+                "name": "id",
+                "type": "ClassAttribute",
+                "owner": "86b57c4c-2f54-4c5a-b1ab-4a59903f8a77",
+                "bounds": {
+                  "x": 350.5,
+                  "y": 420.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "5857e4e0-04c5-4f0d-849b-ca6d7553b6e4": {
+                "id": "5857e4e0-04c5-4f0d-849b-ca6d7553b6e4",
+                "name": "username",
+                "type": "ClassAttribute",
+                "owner": "86b57c4c-2f54-4c5a-b1ab-4a59903f8a77",
+                "bounds": {
+                  "x": 350.5,
+                  "y": 450.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "088d28f7-e9de-47c1-98fe-e5884268338e": {
+                "id": "088d28f7-e9de-47c1-98fe-e5884268338e",
+                "name": "email",
+                "type": "ClassAttribute",
+                "owner": "86b57c4c-2f54-4c5a-b1ab-4a59903f8a77",
+                "bounds": {
+                  "x": 350.5,
+                  "y": 480.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "96ebfef8-192f-4e59-adf9-c3b70229bb72": {
+                "id": "96ebfef8-192f-4e59-adf9-c3b70229bb72",
+                "name": "type",
+                "type": "Enumeration",
+                "owner": null,
+                "bounds": {
+                  "x": -650,
+                  "y": -50,
+                  "width": 160,
+                  "height": 170
+                },
+                "attributes": [
+                  "d4dc60e6-f6f2-4a9c-8d6e-4fa36ddacfb3",
+                  "1977a7fe-ac7e-4aee-9e0c-8af495d618bb",
+                  "17854b1f-fcbe-45ad-8019-c082fb47fa6a",
+                  "38f02849-5117-4ded-8f42-25d529e9b901"
+                ],
+                "methods": []
+              },
+              "d4dc60e6-f6f2-4a9c-8d6e-4fa36ddacfb3": {
+                "id": "d4dc60e6-f6f2-4a9c-8d6e-4fa36ddacfb3",
+                "name": "deadline",
+                "type": "ClassAttribute",
+                "owner": "96ebfef8-192f-4e59-adf9-c3b70229bb72",
+                "bounds": {
+                  "x": -649.5,
+                  "y": 0.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "1977a7fe-ac7e-4aee-9e0c-8af495d618bb": {
+                "id": "1977a7fe-ac7e-4aee-9e0c-8af495d618bb",
+                "name": "meeting",
+                "type": "ClassAttribute",
+                "owner": "96ebfef8-192f-4e59-adf9-c3b70229bb72",
+                "bounds": {
+                  "x": -649.5,
+                  "y": 30.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "17854b1f-fcbe-45ad-8019-c082fb47fa6a": {
+                "id": "17854b1f-fcbe-45ad-8019-c082fb47fa6a",
+                "name": "groupMeeting",
+                "type": "ClassAttribute",
+                "owner": "96ebfef8-192f-4e59-adf9-c3b70229bb72",
+                "bounds": {
+                  "x": -649.5,
+                  "y": 60.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "38f02849-5117-4ded-8f42-25d529e9b901": {
+                "id": "38f02849-5117-4ded-8f42-25d529e9b901",
+                "name": "template",
+                "type": "ClassAttribute",
+                "owner": "96ebfef8-192f-4e59-adf9-c3b70229bb72",
+                "bounds": {
+                  "x": -649.5,
+                  "y": 90.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec": {
+                "id": "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec",
+                "name": "Comment",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -490,
+                  "y": -280,
+                  "width": 160,
+                  "height": 220
+                },
+                "attributes": [
+                  "6e12fecf-035b-4a37-8f58-94eedd617e90",
+                  "6d731501-511e-46c4-99e4-290b511c0bc7",
+                  "8c777c4c-6941-4a42-8483-3325fbbfe68e",
+                  "4c4e5ff4-3400-49d5-b1db-2580c464d4e2",
+                  "fc1a4b4e-c908-4abf-9a62-8c48d23906ca",
+                  "d9042a2f-1d5c-4aa0-a30f-7e3bb4dc4796"
+                ],
+                "methods": []
+              },
+              "6e12fecf-035b-4a37-8f58-94eedd617e90": {
+                "id": "6e12fecf-035b-4a37-8f58-94eedd617e90",
+                "name": "Attribute",
+                "type": "ClassAttribute",
+                "owner": "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec",
+                "bounds": {
+                  "x": -489.5,
+                  "y": -239.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "6d731501-511e-46c4-99e4-290b511c0bc7": {
+                "id": "6d731501-511e-46c4-99e4-290b511c0bc7",
+                "name": "id",
+                "type": "ClassAttribute",
+                "owner": "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec",
+                "bounds": {
+                  "x": -489.5,
+                  "y": -209.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "8c777c4c-6941-4a42-8483-3325fbbfe68e": {
+                "id": "8c777c4c-6941-4a42-8483-3325fbbfe68e",
+                "name": "projectId",
+                "type": "ClassAttribute",
+                "owner": "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec",
+                "bounds": {
+                  "x": -489.5,
+                  "y": -179.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "4c4e5ff4-3400-49d5-b1db-2580c464d4e2": {
+                "id": "4c4e5ff4-3400-49d5-b1db-2580c464d4e2",
+                "name": "createdAt",
+                "type": "ClassAttribute",
+                "owner": "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec",
+                "bounds": {
+                  "x": -489.5,
+                  "y": -149.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "fc1a4b4e-c908-4abf-9a62-8c48d23906ca": {
+                "id": "fc1a4b4e-c908-4abf-9a62-8c48d23906ca",
+                "name": "text",
+                "type": "ClassAttribute",
+                "owner": "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec",
+                "bounds": {
+                  "x": -489.5,
+                  "y": -119.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "str",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "d9042a2f-1d5c-4aa0-a30f-7e3bb4dc4796": {
+                "id": "d9042a2f-1d5c-4aa0-a30f-7e3bb4dc4796",
+                "name": "isPublic",
+                "type": "ClassAttribute",
+                "owner": "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec",
+                "bounds": {
+                  "x": -489.5,
+                  "y": -89.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "bool",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
+              },
+              "4200e9d1-14a2-4b5b-9d0f-1acf4ccd2ed9": {
+                "id": "4200e9d1-14a2-4b5b-9d0f-1acf4ccd2ed9",
+                "name": "ConnectionTimoutSetting",
+                "type": "Class",
+                "owner": null,
+                "bounds": {
+                  "x": -660,
+                  "y": 180,
+                  "width": 160,
+                  "height": 70
+                },
+                "attributes": [
+                  "65d8dc08-1c59-4907-acca-51768842ab97"
+                ],
+                "methods": []
+              },
+              "65d8dc08-1c59-4907-acca-51768842ab97": {
+                "id": "65d8dc08-1c59-4907-acca-51768842ab97",
+                "name": "seconds",
+                "type": "ClassAttribute",
+                "owner": "4200e9d1-14a2-4b5b-9d0f-1acf4ccd2ed9",
+                "bounds": {
+                  "x": -659.5,
+                  "y": 220.5,
+                  "width": 159,
+                  "height": 30
+                },
+                "code": "",
+                "visibility": "public",
+                "attributeType": "int",
+                "implementationType": "none",
+                "stateMachineId": "",
+                "quantumCircuitId": "",
+                "neuralNetworkId": "",
+                "isOptional": false,
+                "isDerived": false,
+                "isId": false,
+                "isExternalId": false
               }
             },
             "relationships": {
-              "rel_da1loiw4a_mwrt3tm7_avu": {
-                "id": "rel_da1loiw4a_mwrt3tm7_avu",
-                "name": "",
-                "type": "ClassBidirectional",
-                "owner": null,
-                "bounds": {
-                  "x": -280,
-                  "y": -337.5,
-                  "width": 390,
-                  "height": 268
-                },
-                "path": [
-                  {
-                    "x": 390,
-                    "y": 230
-                  },
-                  {
-                    "x": 195,
-                    "y": 230
-                  },
-                  {
-                    "x": 195,
-                    "y": 10
-                  },
-                  {
-                    "x": 0,
-                    "y": 10
-                  }
-                ],
-                "source": {
-                  "direction": "Left",
-                  "element": "class_xebn6s64u_mwrt3tm6_o9p",
-                  "multiplicity": "1",
-                  "role": "",
-                  "navigable": true,
-                  "bounds": {
-                    "x": 0,
-                    "y": 0,
-                    "width": 0,
-                    "height": 0
-                  }
-                },
-                "target": {
-                  "direction": "Right",
-                  "element": "class_ypf6o2w6l_mwrsttyt_rxp",
-                  "multiplicity": "0..*",
-                  "role": "",
-                  "navigable": true,
-                  "bounds": {
-                    "x": 0,
-                    "y": 0,
-                    "width": 0,
-                    "height": 0
-                  }
-                },
-                "isManuallyLayouted": false
-              },
-              "rel_quatgczor_mwrtel4b_ebr": {
-                "id": "rel_quatgczor_mwrtel4b_ebr",
-                "name": "",
-                "type": "ClassBidirectional",
-                "owner": null,
-                "bounds": {
-                  "x": 90,
-                  "y": -320,
-                  "width": 290,
-                  "height": 250.5
-                },
-                "path": [
-                  {
-                    "x": 40,
-                    "y": 10
-                  },
-                  {
-                    "x": 0,
-                    "y": 10
-                  },
-                  {
-                    "x": 0,
-                    "y": 110
-                  },
-                  {
-                    "x": 290,
-                    "y": 110
-                  },
-                  {
-                    "x": 290,
-                    "y": 212.5
-                  },
-                  {
-                    "x": 240,
-                    "y": 212.5
-                  }
-                ],
-                "source": {
-                  "direction": "Left",
-                  "element": "class_n86tmatqd_mwrtel4b_c52",
-                  "multiplicity": "0..*",
-                  "role": "",
-                  "navigable": true,
-                  "bounds": {
-                    "x": 0,
-                    "y": 0,
-                    "width": 0,
-                    "height": 0
-                  }
-                },
-                "target": {
-                  "direction": "Right",
-                  "element": "class_xebn6s64u_mwrt3tm6_o9p",
-                  "multiplicity": "0..*",
-                  "role": "",
-                  "navigable": true,
-                  "bounds": {
-                    "x": 0,
-                    "y": 0,
-                    "width": 0,
-                    "height": 0
-                  }
-                },
-                "isManuallyLayouted": false
-              },
               "rel_dpd3hv4zk_mwrtel4c_6s8": {
                 "id": "rel_dpd3hv4zk_mwrtel4c_6s8",
                 "name": "",
                 "type": "ClassOCLLink",
                 "owner": null,
                 "bounds": {
-                  "x": 350,
-                  "y": -420,
-                  "width": 90,
-                  "height": 131
+                  "x": 240,
+                  "y": 180,
+                  "width": 150,
+                  "height": 271
                 },
                 "path": [
                   {
-                    "x": 90,
+                    "x": 150,
                     "y": 10
                   },
                   {
-                    "x": 45,
+                    "x": 75,
                     "y": 10
                   },
                   {
-                    "x": 45,
-                    "y": 110
+                    "x": 75,
+                    "y": 250
                   },
                   {
                     "x": 0,
-                    "y": 110
+                    "y": 250
                   }
                 ],
                 "source": {
@@ -772,11 +1613,48 @@
                   }
                 },
                 "isManuallyLayouted": false
+              },
+              "708d7956-7f98-4abf-99c0-806bf1dfab2f": {
+                "id": "708d7956-7f98-4abf-99c0-806bf1dfab2f",
+                "name": "",
+                "type": "ClassBidirectional",
+                "owner": null,
+                "bounds": {
+                  "x": 240,
+                  "y": 435,
+                  "width": 110,
+                  "height": 48
+                },
+                "path": [
+                  {
+                    "x": 0,
+                    "y": 10
+                  },
+                  {
+                    "x": 110,
+                    "y": 10
+                  }
+                ],
+                "source": {
+                  "direction": "Upright",
+                  "element": "class_n86tmatqd_mwrtel4b_c52",
+                  "multiplicity": "1",
+                  "role": "",
+                  "navigable": true
+                },
+                "target": {
+                  "direction": "Upleft",
+                  "element": "86b57c4c-2f54-4c5a-b1ab-4a59903f8a77",
+                  "multiplicity": "0..*",
+                  "role": "",
+                  "navigable": true
+                },
+                "isManuallyLayouted": false
               }
             },
             "assessments": {}
           },
-          "lastUpdate": "2026-12-06T13:29:46.323Z"
+          "lastUpdate": "2026-12-13T13:33:32.114Z"
         }
       ],
       "GUINoCodeDiagram": [
@@ -1625,6 +2503,38 @@
                                         {
                                           "type": "textnode",
                                           "content": "+ editProject"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "action-button",
+                                      "content": "+ createProject",
+                                      "style": "",
+                                      "classes": [
+                                        "action-button-component"
+                                      ],
+                                      "attributes": {
+                                        "type": "button",
+                                        "data-button-label": "+ editProject",
+                                        "data-action-type": "run-method",
+                                        "data-method-class": "class_n86tmatqd_mwrtel4b_c52",
+                                        "data-method": "method_8j70capyv_mwrtel4b_oet",
+                                        "data-instance-source": "table-user-5",
+                                        "id": "i0nf81-2",
+                                        "data-confirmation": "false",
+                                        "data-confirmation-message": "Are you sure?",
+                                        "button-label": "+ createProject",
+                                        "data-method-name": "5efe041a-35ed-40e9-980a-44987b33b265"
+                                      },
+                                      "button-label": "+ createProject",
+                                      "action-type": "run-method",
+                                      "method-class": "class_n86tmatqd_mwrtel4b_c52",
+                                      "method": "5efe041a-35ed-40e9-980a-44987b33b265",
+                                      "instance-source": "table-user-5",
+                                      "components": [
+                                        {
+                                          "type": "textnode",
+                                          "content": "+ createProject"
                                         }
                                       ]
                                     }
@@ -2919,13 +3829,34 @@
                   "height": "100vh",
                   "font-family": "Arial, sans-serif"
                 }
+              },
+              {
+                "selectors": [
+                  "#i0nf81-2"
+                ],
+                "style": {
+                  "display": "inline-flex",
+                  "align-items": "center",
+                  "padding": "6px 14px",
+                  "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
+                  "color": "#fff",
+                  "text-decoration": "none",
+                  "border-radius": "4px",
+                  "font-size": "13px",
+                  "font-weight": "600",
+                  "letter-spacing": "0.01em",
+                  "cursor": "pointer",
+                  "border": "none",
+                  "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
+                  "transition": "background 0.2s"
+                }
               }
             ],
             "assets": [],
             "symbols": [],
             "version": "0.21.13"
           },
-          "lastUpdate": "2026-12-06T13:28:19.450Z"
+          "lastUpdate": "2026-12-06T14:50:28.438Z"
         }
       ],
       "AgentDiagram": [
@@ -2960,7 +3891,7 @@
             "relationships": {},
             "assessments": {}
           },
-          "lastUpdate": "2026-11-06T13:14:51.776Z"
+          "lastUpdate": "2026-12-06T14:40:14.858Z"
         }
       ]
     },
@@ -2985,6 +3916,18 @@
       "preferredInterface": "model"
     },
     "attribution": {
+      "02e23952-2b25-4d96-8766-0dd052af7410": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "04dc7b8b-8939-4db5-a676-1c3c4a557669": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "088d28f7-e9de-47c1-98fe-e5884268338e": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
       "0e2832b4-ad12-4d4a-8359-680b9f69a612": {
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-12T18:50:00Z"
@@ -2993,17 +3936,141 @@
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-06T13:18:40Z"
       },
-      "18aa95cc-30cd-499c-bc39-3019d849af35": {
+      "1562102d-1a9e-408e-b0f2-26661ffd9894": {
         "addedBy": "fabsi-IDC",
-        "addedAt": "2026-12-06T13:29:48Z"
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "17854b1f-fcbe-45ad-8019-c082fb47fa6a": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "18285739-dde4-4712-8c1b-1b05a2ac1e9b": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "1977a7fe-ac7e-4aee-9e0c-8af495d618bb": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "1cbd3838-2dd8-4e74-8f7e-2e26cd3ceff6": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "222ee8b0-1899-4bb8-ac4e-002c983cedae": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "2ea80859-6953-40a1-b9af-6a17d263db3f": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "34b3c58a-50e6-4c47-abe6-f49f038098f3": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "38f02849-5117-4ded-8f42-25d529e9b901": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "4200e9d1-14a2-4b5b-9d0f-1acf4ccd2ed9": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "42610542-9b9f-4ce5-9cbe-c1d6cb3b2dbe": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "45d13567-9fa5-47e9-9fb4-8f864d0be2e6": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "472d9f68-16f0-43d6-bd35-68a2ea32dc35": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "4c4e5ff4-3400-49d5-b1db-2580c464d4e2": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "5857e4e0-04c5-4f0d-849b-ca6d7553b6e4": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "5efe041a-35ed-40e9-980a-44987b33b265": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "60feec2f-9bc8-483c-b304-c7846544d75b": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "65d8dc08-1c59-4907-acca-51768842ab97": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "6c6213ae-4b50-4176-87c5-86919d739a53": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "6d731501-511e-46c4-99e4-290b511c0bc7": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "6e12fecf-035b-4a37-8f58-94eedd617e90": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "708d7956-7f98-4abf-99c0-806bf1dfab2f": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
       },
       "74d7b262-3513-4703-ac0b-cff6b606b6ce": {
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-12T18:50:00Z"
       },
+      "787b3d13-1e06-4928-a5e9-d5376e89eb1f": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "7c0cd77f-edcc-4d11-a2c9-80a5f5c8f7ec": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "86b57c4c-2f54-4c5a-b1ab-4a59903f8a77": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
       "888ba94d-b774-4751-a7b4-b9065d249521": {
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-12T18:50:00Z"
+      },
+      "8c777c4c-6941-4a42-8483-3325fbbfe68e": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "8d278b7c-e765-430d-b99c-f400ec585dfc": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "92fa2025-bdbe-4b49-bb22-acba77da7d53": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "96ebfef8-192f-4e59-adf9-c3b70229bb72": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "9b6b55e3-d94a-4c2c-873c-62df0682bc8e": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "a04f29f5-a5a1-48ad-83c9-f4192c6255dc": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "adb723c3-cb81-451d-a099-e4662e339815": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
       },
       "attr_14j1w51bg_mwrsttyt_6c0": {
         "addedBy": "fabsi-IDC",
@@ -3041,6 +4108,14 @@
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-22T12:25:19Z"
       },
+      "b3b8c0fc-ed1d-4b9c-bc0e-f2a50d7ba981": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "b9743e1e-f9a2-412c-b600-41d26f87a71c": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
       "class_n86tmatqd_mwrtel4b_c52": {
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-22T13:19:05Z"
@@ -3061,6 +4136,34 @@
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-22T12:25:19Z"
       },
+      "d4dc60e6-f6f2-4a9c-8d6e-4fa36ddacfb3": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "d9042a2f-1d5c-4aa0-a30f-7e3bb4dc4796": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "dc6278f1-4bf1-4ec9-9f26-ecc6f40dc41a": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "e83e1c16-2882-465f-af5c-0d2bcd6a6de5": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "eadd7eb5-c7e5-4411-9dc1-42562eb66ddf": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "f5f63b8b-94c4-4402-805c-774a69e98558": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
+      "fc1a4b4e-c908-4abf-9a62-8c48d23906ca": {
+        "addedBy": "fabsi-IDC",
+        "addedAt": "2026-12-13T13:33:40Z"
+      },
       "method_8j70capyv_mwrtel4b_oet": {
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-22T13:19:05Z"
@@ -3073,15 +4176,7 @@
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-06T13:18:40Z"
       },
-      "rel_da1loiw4a_mwrt3tm7_avu": {
-        "addedBy": "fabsi-IDC",
-        "addedAt": "2026-11-22T12:25:19Z"
-      },
       "rel_dpd3hv4zk_mwrtel4c_6s8": {
-        "addedBy": "fabsi-IDC",
-        "addedAt": "2026-11-22T13:19:05Z"
-      },
-      "rel_quatgczor_mwrtel4b_ebr": {
         "addedBy": "fabsi-IDC",
         "addedAt": "2026-11-22T13:19:05Z"
       }
@@ -3131,12 +4226,56 @@
         {
           "role": "assistant",
           "content": "I'll update your existing app to make that change. It uses the free model by default \u2014 [set up your own API key](wme:add-key) for higher quality.\n\nDo you want to continue?"
+        },
+        {
+          "role": "user",
+          "content": "yes"
+        },
+        {
+          "role": "assistant",
+          "content": "Weiter mit **fabsi\\-IDC\\/hello\\_world** auf `main`."
+        },
+        {
+          "role": "assistant",
+          "content": "Generating your application from your specs\u2026"
+        },
+        {
+          "role": "assistant",
+          "content": "\u26a0\ufe0f Generated **63** files, but the run **stopped early \u2014 the output may be incomplete**. The run was cancelled before the customization loop finished. Top level: `README.md`, `backend`, `buml`, `docker-compose.yml`, `frontend`, `render.yaml`. Start another generation to finish the remaining changes, or use the **Download** button on the run card to save it."
+        },
+        {
+          "role": "assistant",
+          "content": "The Spec-Driven Agent produced output, but the run stopped early so it may be incomplete: The run was cancelled before the customization loop finished.. You can run the generation again to finish the remaining changes."
+        },
+        {
+          "role": "user",
+          "content": "can you give me the python code that would allow me to call the edit functions for a class"
+        },
+        {
+          "role": "assistant",
+          "content": "I'll update your existing app to make that change. It uses the free model by default \u2014 [set up your own API key](wme:add-key) for higher quality.\n\nDo you want to continue?"
+        },
+        {
+          "role": "user",
+          "content": "no just write it in chat"
+        },
+        {
+          "role": "assistant",
+          "content": "I'll update your existing app to make that change. It uses the free model by default \u2014 [set up your own API key](wme:add-key) for higher quality.\n\nDo you want to continue?"
+        },
+        {
+          "role": "user",
+          "content": "no"
+        },
+        {
+          "role": "assistant",
+          "content": "Cancelled. Your model is unchanged."
         }
       ],
-      "updatedAt": "2026-12-06T13:29:19.450Z"
+      "updatedAt": "2026-12-06T13:32:40.231Z"
     }
   },
-  "exportedAt": "2026-12-06T13:29:46.327Z",
+  "exportedAt": "2026-12-13T13:33:32.117Z",
   "version": "2.0.0",
   "editorVersion": "8.9.4"
 }

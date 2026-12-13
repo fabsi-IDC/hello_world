@@ -22,6 +22,16 @@ UserRole: Enumeration = Enumeration(
     }
 )
 
+type: Enumeration = Enumeration(
+    name="type",
+    literals={
+            EnumerationLiteral(name="deadline"),
+			EnumerationLiteral(name="meeting"),
+			EnumerationLiteral(name="groupMeeting"),
+			EnumerationLiteral(name="template")
+    }
+)
+
 # Classes
 HelloWorld = Class(name="HelloWorld")
 TimeService = Class(name="TimeService")
@@ -29,6 +39,10 @@ veryImportantClass = Class(name="veryImportantClass")
 Appointment = Class(name="Appointment")
 Project = Class(name="Project")
 User = Class(name="User")
+Inventation = Class(name="Inventation")
+ProjectMember = Class(name="ProjectMember")
+Comment = Class(name="Comment")
+ConnectionTimoutSetting = Class(name="ConnectionTimoutSetting")
 
 # HelloWorld class attributes and methods
 HelloWorld_id: Property = Property(name="id", type=IntegerType, visibility="private", is_external_id=True)
@@ -49,55 +63,82 @@ veryImportantClass.attributes={veryImportantClass_ThisClassIsForDemonstrationOnl
 
 # Appointment class attributes and methods
 Appointment_name: Property = Property(name="name", type=StringType, visibility="private")
+Appointment_id: Property = Property(name="id", type=IntegerType)
 Appointment_description: Property = Property(name="description", type=StringType, visibility="private", is_optional=True)
-Appointment_type: Property = Property(name="type", type=StringType, visibility="private")
-Appointment_startTime: Property = Property(name="startTime", type=StringType, visibility="private")
-Appointment_endTime: Property = Property(name="endTime", type=StringType, visibility="private")
-Appointment.attributes={Appointment_description, Appointment_endTime, Appointment_name, Appointment_startTime, Appointment_type}
+Appointment_type: Property = Property(name="type", type=type, visibility="private")
+Appointment_start: Property = Property(name="start", type=StringType, visibility="private")
+Appointment_end: Property = Property(name="end", type=StringType, visibility="private")
+Appointment_projectId: Property = Property(name="projectId", type=StringType)
+Appointment.attributes={Appointment_description, Appointment_end, Appointment_id, Appointment_name, Appointment_projectId, Appointment_start, Appointment_type}
 
 # Project class attributes and methods
-Project_name: Property = Property(name="name", type=StringType, visibility="private")
-Project.attributes={Project_name}
+Project_title: Property = Property(name="title", type=StringType, visibility="private")
+Project_id: Property = Property(name="id", type=IntegerType)
+Project_description: Property = Property(name="description", type=StringType)
+Project_project_type: Property = Property(name="project_type", type=StringType)
+Project_start_date: Property = Property(name="start_date", type=StringType)
+Project_deadline: Property = Property(name="deadline", type=StringType)
+Project_status: Property = Property(name="status", type=StringType)
+Project_createdAt: Property = Property(name="createdAt", type=StringType)
+Project_updatedAt: Property = Property(name="updatedAt", type=StringType)
+Project.attributes={Project_createdAt, Project_deadline, Project_description, Project_id, Project_project_type, Project_start_date, Project_status, Project_title, Project_updatedAt}
 
 # User class attributes and methods
-User_name: Property = Property(name="name", type=StringType, visibility="private")
-User_isManager: Property = Property(name="isManager", type=BooleanType)
+User_username: Property = Property(name="username", type=StringType, visibility="private")
+User_id: Property = Property(name="id", type=IntegerType)
+User_email: Property = Property(name="email", type=StringType)
+User_firstName: Property = Property(name="firstName", type=StringType)
+User_lastName: Property = Property(name="lastName", type=StringType)
+User_studentId: Property = Property(name="studentId", type=StringType)
+User_degreeProgram: Property = Property(name="degreeProgram", type=StringType)
+User_examinationRegulations: Property = Property(name="examinationRegulations", type=StringType)
+User_anonymized: Property = Property(name="anonymized", type=BooleanType)
 User_m_editProject: Method = Method(name="editProject", parameters=[Parameter(name='project', type=Project)], type=AnyType, implementation_type=MethodImplementationType.NONE)
-User.attributes={User_isManager, User_name}
-User.methods={User_m_editProject}
+User_m_createProject: Method = Method(name="createProject", parameters=[], type=StringType, implementation_type=MethodImplementationType.NONE)
+User.attributes={User_anonymized, User_degreeProgram, User_email, User_examinationRegulations, User_firstName, User_id, User_lastName, User_studentId, User_username}
+User.methods={User_m_createProject, User_m_editProject}
+
+# Inventation class attributes and methods
+Inventation_id: Property = Property(name="id", type=IntegerType)
+Inventation_email: Property = Property(name="email", type=StringType)
+Inventation_projectId: Property = Property(name="projectId", type=IntegerType)
+Inventation_status: Property = Property(name="status", type=StringType)
+Inventation_expiresAt: Property = Property(name="expiresAt", type=StringType)
+Inventation.attributes={Inventation_email, Inventation_expiresAt, Inventation_id, Inventation_projectId, Inventation_status}
+
+# ProjectMember class attributes and methods
+ProjectMember_id: Property = Property(name="id", type=IntegerType)
+ProjectMember_username: Property = Property(name="username", type=StringType)
+ProjectMember_email: Property = Property(name="email", type=StringType)
+ProjectMember.attributes={ProjectMember_email, ProjectMember_id, ProjectMember_username}
+
+# Comment class attributes and methods
+Comment_Attribute: Property = Property(name="Attribute", type=StringType)
+Comment_id: Property = Property(name="id", type=IntegerType)
+Comment_projectId: Property = Property(name="projectId", type=StringType)
+Comment_createdAt: Property = Property(name="createdAt", type=StringType)
+Comment_text: Property = Property(name="text", type=StringType)
+Comment_isPublic: Property = Property(name="isPublic", type=BooleanType)
+Comment.attributes={Comment_Attribute, Comment_createdAt, Comment_id, Comment_isPublic, Comment_projectId, Comment_text}
+
+# ConnectionTimoutSetting class attributes and methods
+ConnectionTimoutSetting_seconds: Property = Property(name="seconds", type=IntegerType)
+ConnectionTimoutSetting.attributes={ConnectionTimoutSetting_seconds}
 
 # Relationships
-Project_Appointment: BinaryAssociation = BinaryAssociation(
-    name="Project_Appointment",
+User_ProjectMember: BinaryAssociation = BinaryAssociation(
+    name="User_ProjectMember",
     ends={
-        Property(name="project", type=Project, multiplicity=Multiplicity(1, 1)),
-        Property(name="appointment", type=Appointment, multiplicity=Multiplicity(0, 9999))
+        Property(name="user", type=User, multiplicity=Multiplicity(1, 1)),
+        Property(name="projectmember", type=ProjectMember, multiplicity=Multiplicity(0, 9999))
     }
 )
-User_Project: BinaryAssociation = BinaryAssociation(
-    name="User_Project",
-    ends={
-        Property(name="user", type=User, multiplicity=Multiplicity(0, 9999)),
-        Property(name="project", type=Project, multiplicity=Multiplicity(0, 9999))
-    }
-)
-
-
-# OCL Constraints
-editProject_pre_1_1: Constraint = Constraint(
-    name="editProject_pre_1_1",
-    context=User,
-    expression="context User::editProject(project: Project) pre: self.isManager = true",
-    language="OCL",
-    description="Only users with the Manager role may edit a project."
-)
-User_m_editProject.add_pre(editProject_pre_1_1)
 
 # Domain Model
 domain_model = DomainModel(
     name="Class_Diagram",
-    types={HelloWorld, TimeService, veryImportantClass, Appointment, Project, User, UserRole},
-    associations={Project_Appointment, User_Project},
+    types={HelloWorld, TimeService, veryImportantClass, Appointment, Project, User, Inventation, ProjectMember, Comment, ConnectionTimoutSetting, UserRole, type},
+    associations={User_ProjectMember},
     generalizations=set(),
     metadata=None
 )
@@ -234,10 +275,6 @@ i14uya = Text(
 table_appointment_3_col_0 = FieldColumn(label="Name", field=Appointment_name)
 table_appointment_3_col_1 = FieldColumn(label="Description", field=Appointment_description)
 table_appointment_3_col_2 = FieldColumn(label="Type", field=Appointment_type)
-table_appointment_3_col_3 = FieldColumn(label="StartTime", field=Appointment_startTime)
-table_appointment_3_col_4 = FieldColumn(label="EndTime", field=Appointment_endTime)
-table_appointment_3_col_5_path = bind_association_end(domain_model, "project")
-table_appointment_3_col_5 = LookupColumn(label="Project", path=table_appointment_3_col_5_path, field=Project_name)
 table_appointment_3 = Table(
     name="table_appointment_3",
     title="Appointment List",
@@ -247,7 +284,7 @@ table_appointment_3 = Table(
     show_pagination=True,
     rows_per_page=5,
     action_buttons=True,
-    columns=[table_appointment_3_col_0, table_appointment_3_col_1, table_appointment_3_col_2, table_appointment_3_col_3, table_appointment_3_col_4, table_appointment_3_col_5],
+    columns=[table_appointment_3_col_0, table_appointment_3_col_1, table_appointment_3_col_2],
     styling=Styling(size=Size(width="100%", min_height="400px", unit_size=UnitSize.PERCENTAGE), color=Color(color_palette="default", primary_color="#2c3e50")),
     component_id="table-appointment-3",
     display_order=2,
@@ -384,11 +421,6 @@ iay198 = Text(
     display_order=1,
     custom_attributes={"id": "iay198"}
 )
-table_project_4_col_0 = FieldColumn(label="Name", field=Project_name)
-table_project_4_col_1_path = bind_association_end(domain_model, "appointment")
-table_project_4_col_1 = LookupColumn(label="Appointment", path=table_project_4_col_1_path, field=Appointment_name)
-table_project_4_col_2_path = bind_association_end(domain_model, "user")
-table_project_4_col_2 = LookupColumn(label="User", path=table_project_4_col_2_path, field=User_name)
 table_project_4 = Table(
     name="table_project_4",
     title="Project List",
@@ -398,7 +430,6 @@ table_project_4 = Table(
     show_pagination=True,
     rows_per_page=5,
     action_buttons=True,
-    columns=[table_project_4_col_0, table_project_4_col_1, table_project_4_col_2],
     styling=Styling(size=Size(width="100%", min_height="400px", unit_size=UnitSize.PERCENTAGE), color=Color(color_palette="default", primary_color="#2c3e50")),
     component_id="table-project-4",
     display_order=2,
@@ -535,10 +566,6 @@ io87lg = Text(
     display_order=1,
     custom_attributes={"id": "io87lg"}
 )
-table_user_5_col_0 = FieldColumn(label="Name", field=User_name)
-table_user_5_col_1 = FieldColumn(label="IsManager", field=User_isManager)
-table_user_5_col_2_path = bind_association_end(domain_model, "project")
-table_user_5_col_2 = LookupColumn(label="Project", path=table_user_5_col_2_path, field=Project_name)
 table_user_5 = Table(
     name="table_user_5",
     title="User List",
@@ -548,7 +575,6 @@ table_user_5 = Table(
     show_pagination=True,
     rows_per_page=5,
     action_buttons=True,
-    columns=[table_user_5_col_0, table_user_5_col_1, table_user_5_col_2],
     styling=Styling(size=Size(width="100%", min_height="400px", unit_size=UnitSize.PERCENTAGE), color=Color(color_palette="default", primary_color="#2c3e50")),
     component_id="table-user-5",
     display_order=2,
@@ -578,10 +604,27 @@ i0nf81 = Button(
     css_classes=["action-button-component"],
     custom_attributes={"type": "button", "data-button-label": "+ editProject", "data-action-type": "run-method", "data-method-class": "class_n86tmatqd_mwrtel4b_c52", "data-method": "method_8j70capyv_mwrtel4b_oet", "data-instance-source": "table-user-5", "id": "i0nf81", "data-confirmation": "false", "data-confirmation-message": "Are you sure?", "button-label": "+ editProject", "data-method-name": "method_8j70capyv_mwrtel4b_oet"}
 )
+i0nf81_2 = Button(
+    name="i0nf81_2",
+    description="Button component",
+    label="+ createProject",
+    buttonType=ButtonType.CustomizableButton,
+    actionType=ButtonActionType.RunMethod,
+    method_btn=User_m_createProject,
+    instance_source="table-user-5",
+    is_instance_method=True,
+    confirmation_message="Are you sure?",
+    styling=Styling(size=Size(padding="6px 14px", font_size="13px", font_weight="600", text_decoration="none", letter_spacing="0.01em"), position=Position(display="inline-flex", cursor="pointer", transition="background 0.2s"), color=Color(background_color="linear-gradient(90deg, #2563eb 0%, #1e40af 100%)", text_color="#fff", color_palette="default", border_radius="4px", border="none", box_shadow="0 1px 4px rgba(37,99,235,0.10)"), layout=Layout(layout_type=LayoutType.FLEX, align_items="center")),
+    component_id="i0nf81-2",
+    tag_name="button",
+    display_order=1,
+    css_classes=["action-button-component"],
+    custom_attributes={"type": "button", "data-button-label": "+ editProject", "data-action-type": "run-method", "data-method-class": "class_n86tmatqd_mwrtel4b_c52", "data-method": "method_8j70capyv_mwrtel4b_oet", "data-instance-source": "table-user-5", "id": "i0nf81-2", "data-confirmation": "false", "data-confirmation-message": "Are you sure?", "button-label": "+ createProject", "data-method-name": "5efe041a-35ed-40e9-980a-44987b33b265"}
+)
 i1iqzv = ViewContainer(
     name="i1iqzv",
     description=" component",
-    view_elements={i0nf81},
+    view_elements={i0nf81, i0nf81_2},
     styling=Styling(size=Size(margin_top="20px"), position=Position(display="flex"), color=Color(color_palette="default"), layout=Layout(layout_type=LayoutType.FLEX, flex_wrap="wrap", gap="10px")),
     component_id="i1iqzv",
     display_order=3,
