@@ -1699,7 +1699,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "BESSER"
+                                      "content": "✦  BESSER"
                                     }
                                   ]
                                 },
@@ -1757,7 +1757,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "\u00a9 2026 BESSER. All rights reserved."
+                                      "content": "© 2026 BESSER. All rights reserved."
                                     }
                                   ]
                                 }
@@ -1778,7 +1778,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "Appointment"
+                                      "content": "Appointments"
                                     }
                                   ]
                                 },
@@ -1791,7 +1791,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "Manage Appointment data"
+                                      "content": "Filter by project or sort by start time to plan your team’s schedule."
                                     }
                                   ]
                                 },
@@ -1802,8 +1802,8 @@
                                     "has-data-binding"
                                   ],
                                   "attributes": {
-                                    "chart-color": "#2c3e50",
-                                    "chart-title": "Appointment List",
+                                    "chart-color": "#513d91",
+                                    "chart-title": "Project schedule",
                                     "data-source": "class_ypf6o2w6l_mwrsttyt_rxp",
                                     "show-header": "true",
                                     "striped-rows": "false",
@@ -1830,30 +1830,28 @@
                                         "_expanded": false
                                       },
                                       {
-                                        "field": "startTime",
-                                        "label": "StartTime",
+                                        "field": "start",
+                                        "label": "Start",
                                         "columnType": "field",
                                         "_expanded": false
                                       },
                                       {
-                                        "field": "endTime",
-                                        "label": "EndTime",
+                                        "field": "end",
+                                        "label": "End",
                                         "columnType": "field",
                                         "_expanded": false
                                       },
                                       {
-                                        "field": "Project",
-                                        "label": "Project",
-                                        "columnType": "lookup",
-                                        "lookupEntity": "class_xebn6s64u_mwrt3tm6_o9p",
-                                        "lookupField": "name",
+                                        "field": "projectId",
+                                        "label": "Project ID",
+                                        "columnType": "field",
                                         "_expanded": false
                                       }
                                     ],
                                     "id": "table-appointment-3",
                                     "filter": ""
                                   },
-                                  "chart-title": "Appointment List",
+                                  "chart-title": "Project schedule",
                                   "data-source": "class_ypf6o2w6l_mwrsttyt_rxp",
                                   "show-header": "true",
                                   "striped-rows": "false",
@@ -1881,23 +1879,21 @@
                                       "_expanded": false
                                     },
                                     {
-                                      "field": "startTime",
-                                      "label": "StartTime",
+                                      "field": "start",
+                                      "label": "Start",
                                       "columnType": "field",
                                       "_expanded": false
                                     },
                                     {
-                                      "field": "endTime",
-                                      "label": "EndTime",
+                                      "field": "end",
+                                      "label": "End",
                                       "columnType": "field",
                                       "_expanded": false
                                     },
                                     {
-                                      "field": "Project",
-                                      "label": "Project",
-                                      "columnType": "lookup",
-                                      "lookupEntity": "class_xebn6s64u_mwrt3tm6_o9p",
-                                      "lookupField": "name",
+                                      "field": "projectId",
+                                      "label": "Project ID",
+                                      "columnType": "field",
                                       "_expanded": false
                                     }
                                   ],
@@ -1940,7 +1936,7 @@
                                       ]
                                     }
                                   ],
-                                  "chart-color": "#2c3e50"
+                                  "chart-color": "#513d91"
                                 }
                               ]
                             }
@@ -1959,7 +1955,7 @@
                 ],
                 "id": "page-appointment-3",
                 "route_path": "/appointment",
-                "besserBaseSnapshot": "{\"components\":[{\"attributes\":{\"id\":\"ipw6az\"},\"components\":[{\"tagName\":\"nav\",\"attributes\":{\"id\":\"i392pq\"},\"components\":[{\"tagName\":\"h2\",\"type\":\"text\",\"attributes\":{\"id\":\"iyr5v4\"},\"components\":[{\"type\":\"textnode\",\"content\":\"BESSER\"}]},{\"attributes\":{\"id\":\"ia33ns\"},\"components\":[{\"type\":\"link\",\"attributes\":{\"href\":\"/appointment\",\"id\":\"irzqof\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Appointment\"}]},{\"type\":\"link\",\"attributes\":{\"href\":\"/project\",\"id\":\"iobrmw\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Project\"}]},{\"type\":\"link\",\"attributes\":{\"href\":\"/user\",\"id\":\"i8rbqi\"},\"components\":[{\"type\":\"textnode\",\"content\":\"User\"}]}]},{\"type\":\"text\",\"attributes\":{\"id\":\"iyuz1c\"},\"components\":[{\"type\":\"textnode\",\"content\":\"\u00a9 2026 BESSER. All rights reserved.\"}]}]},{\"tagName\":\"main\",\"attributes\":{\"id\":\"i6nrxl\"},\"components\":[{\"tagName\":\"h1\",\"type\":\"text\",\"attributes\":{\"id\":\"i72o4l\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Appointment\"}]},{\"tagName\":\"p\",\"type\":\"text\",\"attributes\":{\"id\":\"i14uya\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Manage Appointment data\"}]},{\"type\":\"table\",\"style\":\"\",\"classes\":[\"has-data-binding\"],\"attributes\":{\"chart-color\":\"#2c3e50\",\"chart-title\":\"Appointment List\",\"data-source\":\"class_ypf6o2w6l_mwrsttyt_rxp\",\"show-header\":\"true\",\"striped-rows\":\"false\",\"show-pagination\":\"true\",\"rows-per-page\":\"5\",\"action-buttons\":\"true\",\"columns\":[{\"field\":\"name\",\"label\":\"Name\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"description\",\"label\":\"Description\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"type\",\"label\":\"Type\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"startTime\",\"label\":\"StartTime\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"endTime\",\"label\":\"EndTime\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"Project\",\"label\":\"Project\",\"columnType\":\"lookup\",\"lookupEntity\":\"class_xebn6s64u_mwrt3tm6_o9p\",\"lookupField\":\"name\",\"_expanded\":false}],\"id\":\"table-appointment-3\",\"filter\":\"\"},\"chart-title\":\"Appointment List\",\"data-source\":\"class_ypf6o2w6l_mwrsttyt_rxp\",\"show-header\":\"true\",\"striped-rows\":\"false\",\"show-pagination\":\"true\",\"action-buttons\":\"true\",\"rows-per-page\":\"5\",\"filter\":\"\",\"columns\":[{\"field\":\"name\",\"label\":\"Name\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"description\",\"label\":\"Description\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"type\",\"label\":\"Type\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"startTime\",\"label\":\"StartTime\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"endTime\",\"label\":\"EndTime\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"Project\",\"label\":\"Project\",\"columnType\":\"lookup\",\"lookupEntity\":\"class_xebn6s64u_mwrt3tm6_o9p\",\"lookupField\":\"name\",\"_expanded\":false}],\"components\":[{\"type\":\"tbody\",\"draggable\":[\"table\"],\"droppable\":[\"tr\"],\"components\":[{\"type\":\"row\",\"draggable\":[\"thead\",\"tbody\",\"tfoot\"],\"droppable\":[\"th\",\"td\"],\"classes\":[\"row\"],\"components\":[{\"type\":\"cell\",\"draggable\":[\"tr\"],\"classes\":[\"cell\"]}]}]}],\"chart-color\":\"#2c3e50\"}]}]}],\"css\":[{\"selectors\":[\"#ipw6az\"],\"style\":{\"display\":\"flex\",\"height\":\"100vh\",\"font-family\":\"Arial, sans-serif\"}},{\"selectors\":[\"#i392pq\"],\"style\":{\"width\":\"250px\",\"background\":\"linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)\",\"color\":\"white\",\"padding\":\"20px\",\"overflow-y\":\"auto\",\"display\":\"flex\",\"flex-direction\":\"column\"}},{\"selectors\":[\"#iyr5v4\"],\"style\":{\"margin-top\":\"0\",\"font-size\":\"24px\",\"margin-bottom\":\"30px\",\"font-weight\":\"bold\"}},{\"selectors\":[\"#ia33ns\"],\"style\":{\"display\":\"flex\",\"flex-direction\":\"column\",\"flex\":\"1\"}},{\"selectors\":[\"#irzqof\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"rgba(255,255,255,0.2)\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#iobrmw\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"transparent\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#i8rbqi\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"transparent\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#iyuz1c\"],\"style\":{\"margin-top\":\"auto\",\"padding-top\":\"20px\",\"border-top\":\"1px solid rgba(255,255,255,0.2)\",\"font-size\":\"11px\",\"opacity\":\"0.8\",\"text-align\":\"center\"}},{\"selectors\":[\"#i6nrxl\"],\"style\":{\"flex\":\"1\",\"padding\":\"40px\",\"overflow-y\":\"auto\",\"background\":\"#f5f5f5\"}},{\"selectors\":[\"#i72o4l\"],\"style\":{\"margin-top\":\"0\",\"color\":\"#333\",\"font-size\":\"32px\",\"margin-bottom\":\"10px\"}},{\"selectors\":[\"#i14uya\"],\"style\":{\"color\":\"#666\",\"margin-bottom\":\"30px\"}},{\"selectors\":[\"#table-appointment-3\"],\"style\":{\"width\":\"100%\",\"min-height\":\"400px\"}}]}"
+                "besserBaseSnapshot": "{\"components\":[{\"attributes\":{\"id\":\"ipw6az\"},\"components\":[{\"tagName\":\"nav\",\"attributes\":{\"id\":\"i392pq\"},\"components\":[{\"tagName\":\"h2\",\"type\":\"text\",\"attributes\":{\"id\":\"iyr5v4\"},\"components\":[{\"type\":\"textnode\",\"content\":\"BESSER\"}]},{\"attributes\":{\"id\":\"ia33ns\"},\"components\":[{\"type\":\"link\",\"attributes\":{\"href\":\"/appointment\",\"id\":\"irzqof\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Appointment\"}]},{\"type\":\"link\",\"attributes\":{\"href\":\"/project\",\"id\":\"iobrmw\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Project\"}]},{\"type\":\"link\",\"attributes\":{\"href\":\"/user\",\"id\":\"i8rbqi\"},\"components\":[{\"type\":\"textnode\",\"content\":\"User\"}]}]},{\"type\":\"text\",\"attributes\":{\"id\":\"iyuz1c\"},\"components\":[{\"type\":\"textnode\",\"content\":\"© 2026 BESSER. All rights reserved.\"}]}]},{\"tagName\":\"main\",\"attributes\":{\"id\":\"i6nrxl\"},\"components\":[{\"tagName\":\"h1\",\"type\":\"text\",\"attributes\":{\"id\":\"i72o4l\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Appointments\"}]},{\"tagName\":\"p\",\"type\":\"text\",\"attributes\":{\"id\":\"i14uya\"},\"components\":[{\"type\":\"textnode\",\"content\":\"Filter by project or sort by start time to plan your team’s schedule.\"}]},{\"type\":\"table\",\"style\":\"\",\"classes\":[\"has-data-binding\"],\"attributes\":{\"chart-color\":\"#513d91\",\"chart-title\":\"Project schedule\",\"data-source\":\"class_ypf6o2w6l_mwrsttyt_rxp\",\"show-header\":\"true\",\"striped-rows\":\"false\",\"show-pagination\":\"true\",\"rows-per-page\":\"5\",\"action-buttons\":\"true\",\"columns\":[{\"field\":\"name\",\"label\":\"Name\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"description\",\"label\":\"Description\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"type\",\"label\":\"Type\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"start\",\"label\":\"Start\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"end\",\"label\":\"End\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"projectId\",\"label\":\"Project ID\",\"columnType\":\"field\",\"_expanded\":false}],\"id\":\"table-appointment-3\",\"filter\":\"\"},\"chart-title\":\"Project schedule\",\"data-source\":\"class_ypf6o2w6l_mwrsttyt_rxp\",\"show-header\":\"true\",\"striped-rows\":\"false\",\"show-pagination\":\"true\",\"action-buttons\":\"true\",\"rows-per-page\":\"5\",\"filter\":\"\",\"columns\":[{\"field\":\"name\",\"label\":\"Name\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"description\",\"label\":\"Description\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"type\",\"label\":\"Type\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"start\",\"label\":\"Start\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"end\",\"label\":\"End\",\"columnType\":\"field\",\"_expanded\":false},{\"field\":\"projectId\",\"label\":\"Project ID\",\"columnType\":\"field\",\"_expanded\":false}],\"components\":[{\"type\":\"tbody\",\"draggable\":[\"table\"],\"droppable\":[\"tr\"],\"components\":[{\"type\":\"row\",\"draggable\":[\"thead\",\"tbody\",\"tfoot\"],\"droppable\":[\"th\",\"td\"],\"classes\":[\"row\"],\"components\":[{\"type\":\"cell\",\"draggable\":[\"tr\"],\"classes\":[\"cell\"]}]}]}],\"chart-color\":\"#513d91\"}]}]}],\"css\":[{\"selectors\":[\"#ipw6az\"],\"style\":{\"display\":\"flex\",\"height\":\"100vh\",\"font-family\":\"Arial, sans-serif\"}},{\"selectors\":[\"#i392pq\"],\"style\":{\"width\":\"250px\",\"background\":\"linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)\",\"color\":\"white\",\"padding\":\"20px\",\"overflow-y\":\"auto\",\"display\":\"flex\",\"flex-direction\":\"column\"}},{\"selectors\":[\"#iyr5v4\"],\"style\":{\"margin-top\":\"0\",\"font-size\":\"24px\",\"margin-bottom\":\"30px\",\"font-weight\":\"bold\"}},{\"selectors\":[\"#ia33ns\"],\"style\":{\"display\":\"flex\",\"flex-direction\":\"column\",\"flex\":\"1\"}},{\"selectors\":[\"#irzqof\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"rgba(255,255,255,0.2)\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#iobrmw\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"transparent\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#i8rbqi\"],\"style\":{\"color\":\"white\",\"text-decoration\":\"none\",\"padding\":\"10px 15px\",\"display\":\"block\",\"background\":\"transparent\",\"border-radius\":\"4px\",\"margin-bottom\":\"5px\"}},{\"selectors\":[\"#iyuz1c\"],\"style\":{\"margin-top\":\"auto\",\"padding-top\":\"20px\",\"border-top\":\"1px solid rgba(255,255,255,0.2)\",\"font-size\":\"11px\",\"opacity\":\"0.8\",\"text-align\":\"center\"}},{\"selectors\":[\"#i6nrxl\"],\"style\":{\"flex\":\"1\",\"padding\":\"40px\",\"overflow-y\":\"auto\",\"background\":\"#f5f5f5\"}},{\"selectors\":[\"#i72o4l\"],\"style\":{\"margin-top\":\"0\",\"color\":\"#333\",\"font-size\":\"32px\",\"margin-bottom\":\"10px\"}},{\"selectors\":[\"#i14uya\"],\"style\":{\"color\":\"#666\",\"margin-bottom\":\"30px\"}},{\"selectors\":[\"#table-appointment-3\"],\"style\":{\"width\":\"100%\",\"min-height\":\"400px\"}}],\"fontSizes\":{\"#idyr\":16,\"#ipw6az\":16,\"#i392pq\":16,\"#iyr5v4\":24,\"#ia33ns\":16,\"#irzqof\":16,\"#iobrmw\":16,\"#i8rbqi\":16,\"#iyuz1c\":11,\"#i6nrxl\":16,\"#i72o4l\":32,\"#i14uya\":16,\"#table-appointment-3\":16,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(1) > h3:nth-of-type(1)\":18.72,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)\":13,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)\":13,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(1)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(2)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(3)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(4)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(5)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(6)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(7)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(1)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(2)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(3)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(4)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(5)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(6)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(7)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(1)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(2)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(1)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(2)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(3)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(4)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(5)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(6)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(7)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(1)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(2) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(2)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(1)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(2)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(3)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(4)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(5)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(6)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(7)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(1)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(3) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(2)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(1)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(2)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(3)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(4)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(5)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(6)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(7)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(1)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(4) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(2)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(1)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(2)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(3)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(4)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(5)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(6)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(7)\":14,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(1)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(3) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(5) > td:nth-of-type(7) > div:nth-of-type(1) > button:nth-of-type(2)\":13.3333,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)\":13,\"#table-appointment-3 > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2)\":13}}"
               },
               {
                 "name": "Project",
@@ -1997,7 +1993,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "BESSER"
+                                      "content": "✦  BESSER"
                                     }
                                   ]
                                 },
@@ -2055,7 +2051,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "\u00a9 2026 BESSER. All rights reserved."
+                                      "content": "© 2026 BESSER. All rights reserved."
                                     }
                                   ]
                                 }
@@ -2076,7 +2072,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "Project"
+                                      "content": "Projects"
                                     }
                                   ]
                                 },
@@ -2089,7 +2085,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "Manage Project data"
+                                      "content": "Use the project ID to find related appointments in the schedule."
                                     }
                                   ]
                                 },
@@ -2100,8 +2096,8 @@
                                     "has-data-binding"
                                   ],
                                   "attributes": {
-                                    "chart-color": "#2c3e50",
-                                    "chart-title": "Project List",
+                                    "chart-color": "#513d91",
+                                    "chart-title": "Project directory",
                                     "data-source": "class_xebn6s64u_mwrt3tm6_o9p",
                                     "show-header": "true",
                                     "striped-rows": "false",
@@ -2110,32 +2106,34 @@
                                     "action-buttons": "true",
                                     "columns": [
                                       {
-                                        "field": "name",
-                                        "label": "Name",
+                                        "field": "title",
+                                        "label": "Title",
                                         "columnType": "field",
                                         "_expanded": false
                                       },
                                       {
-                                        "field": "Appointment",
-                                        "label": "Appointment",
-                                        "columnType": "lookup",
-                                        "lookupEntity": "class_ypf6o2w6l_mwrsttyt_rxp",
-                                        "lookupField": "name",
+                                        "field": "id",
+                                        "label": "Project ID",
+                                        "columnType": "field",
                                         "_expanded": false
                                       },
                                       {
-                                        "field": "User",
-                                        "label": "User",
-                                        "columnType": "lookup",
-                                        "lookupEntity": "class_n86tmatqd_mwrtel4b_c52",
-                                        "lookupField": "name",
+                                        "field": "status",
+                                        "label": "Status",
+                                        "columnType": "field",
+                                        "_expanded": false
+                                      },
+                                      {
+                                        "field": "deadline",
+                                        "label": "Deadline",
+                                        "columnType": "field",
                                         "_expanded": false
                                       }
                                     ],
                                     "id": "table-project-4",
                                     "filter": ""
                                   },
-                                  "chart-title": "Project List",
+                                  "chart-title": "Project directory",
                                   "data-source": "class_xebn6s64u_mwrt3tm6_o9p",
                                   "show-header": "true",
                                   "striped-rows": "false",
@@ -2145,25 +2143,27 @@
                                   "filter": "",
                                   "columns": [
                                     {
-                                      "field": "name",
-                                      "label": "Name",
+                                      "field": "title",
+                                      "label": "Title",
                                       "columnType": "field",
                                       "_expanded": false
                                     },
                                     {
-                                      "field": "Appointment",
-                                      "label": "Appointment",
-                                      "columnType": "lookup",
-                                      "lookupEntity": "class_ypf6o2w6l_mwrsttyt_rxp",
-                                      "lookupField": "name",
+                                      "field": "id",
+                                      "label": "Project ID",
+                                      "columnType": "field",
                                       "_expanded": false
                                     },
                                     {
-                                      "field": "User",
-                                      "label": "User",
-                                      "columnType": "lookup",
-                                      "lookupEntity": "class_n86tmatqd_mwrtel4b_c52",
-                                      "lookupField": "name",
+                                      "field": "status",
+                                      "label": "Status",
+                                      "columnType": "field",
+                                      "_expanded": false
+                                    },
+                                    {
+                                      "field": "deadline",
+                                      "label": "Deadline",
+                                      "columnType": "field",
                                       "_expanded": false
                                     }
                                   ],
@@ -2206,7 +2206,7 @@
                                       ]
                                     }
                                   ],
-                                  "chart-color": "#2c3e50"
+                                  "chart-color": "#513d91"
                                 }
                               ]
                             }
@@ -2262,7 +2262,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "BESSER"
+                                      "content": "✦  BESSER"
                                     }
                                   ]
                                 },
@@ -2320,7 +2320,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "\u00a9 2026 BESSER. All rights reserved."
+                                      "content": "© 2026 BESSER. All rights reserved."
                                     }
                                   ]
                                 }
@@ -2341,7 +2341,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "User"
+                                      "content": "Users"
                                     }
                                   ]
                                 },
@@ -2354,7 +2354,7 @@
                                   "components": [
                                     {
                                       "type": "textnode",
-                                      "content": "Manage User data"
+                                      "content": "Find team members by username or email address."
                                     }
                                   ]
                                 },
@@ -2365,8 +2365,8 @@
                                     "has-data-binding"
                                   ],
                                   "attributes": {
-                                    "chart-color": "#2c3e50",
-                                    "chart-title": "User List",
+                                    "chart-color": "#513d91",
+                                    "chart-title": "Team directory",
                                     "data-source": "class_n86tmatqd_mwrtel4b_c52",
                                     "show-header": "true",
                                     "striped-rows": "false",
@@ -2375,30 +2375,34 @@
                                     "action-buttons": "true",
                                     "columns": [
                                       {
-                                        "field": "name",
-                                        "label": "Name",
+                                        "field": "username",
+                                        "label": "Username",
                                         "columnType": "field",
                                         "_expanded": false
                                       },
                                       {
-                                        "field": "isManager",
-                                        "label": "IsManager",
+                                        "field": "firstName",
+                                        "label": "First name",
                                         "columnType": "field",
                                         "_expanded": false
                                       },
                                       {
-                                        "field": "Project",
-                                        "label": "Project",
-                                        "columnType": "lookup",
-                                        "lookupEntity": "class_xebn6s64u_mwrt3tm6_o9p",
-                                        "lookupField": "name",
+                                        "field": "lastName",
+                                        "label": "Last name",
+                                        "columnType": "field",
+                                        "_expanded": false
+                                      },
+                                      {
+                                        "field": "email",
+                                        "label": "Email",
+                                        "columnType": "field",
                                         "_expanded": false
                                       }
                                     ],
                                     "id": "table-user-5",
                                     "filter": ""
                                   },
-                                  "chart-title": "User List",
+                                  "chart-title": "Team directory",
                                   "data-source": "class_n86tmatqd_mwrtel4b_c52",
                                   "show-header": "true",
                                   "striped-rows": "false",
@@ -2408,23 +2412,27 @@
                                   "filter": "",
                                   "columns": [
                                     {
-                                      "field": "name",
-                                      "label": "Name",
+                                      "field": "username",
+                                      "label": "Username",
                                       "columnType": "field",
                                       "_expanded": false
                                     },
                                     {
-                                      "field": "isManager",
-                                      "label": "IsManager",
+                                      "field": "firstName",
+                                      "label": "First name",
                                       "columnType": "field",
                                       "_expanded": false
                                     },
                                     {
-                                      "field": "Project",
-                                      "label": "Project",
-                                      "columnType": "lookup",
-                                      "lookupEntity": "class_xebn6s64u_mwrt3tm6_o9p",
-                                      "lookupField": "name",
+                                      "field": "lastName",
+                                      "label": "Last name",
+                                      "columnType": "field",
+                                      "_expanded": false
+                                    },
+                                    {
+                                      "field": "email",
+                                      "label": "Email",
+                                      "columnType": "field",
                                       "_expanded": false
                                     }
                                   ],
@@ -2467,7 +2475,7 @@
                                       ]
                                     }
                                   ],
-                                  "chart-color": "#2c3e50"
+                                  "chart-color": "#513d91"
                                 },
                                 {
                                   "attributes": {
@@ -3383,10 +3391,12 @@
                   "#iyr5v4"
                 ],
                 "style": {
-                  "margin-top": "0",
-                  "font-size": "24px",
-                  "margin-bottom": "30px",
-                  "font-weight": "bold"
+                  "font-size": "22px",
+                  "font-weight": "bold",
+                  "letter-spacing": "2px",
+                  "margin": "0px 0 42px 0",
+                  "padding": "0 0 0 12px",
+                  "color": "#f4efff"
                 }
               },
               {
@@ -3394,13 +3404,15 @@
                   "#irzqof"
                 ],
                 "style": {
-                  "color": "white",
+                  "color": "#473082",
                   "text-decoration": "none",
-                  "padding": "10px 15px",
+                  "padding": "13px 15px 13px 15px",
                   "display": "block",
                   "background": "rgba(255,255,255,0.2)",
-                  "border-radius": "4px",
-                  "margin-bottom": "5px"
+                  "border-radius": "10px 10px 10px 10px",
+                  "margin-bottom": "5px",
+                  "background-color": "#ffffff",
+                  "font-weight": "700"
                 }
               },
               {
@@ -3459,10 +3471,10 @@
                   "#i392pq"
                 ],
                 "style": {
-                  "width": "250px",
+                  "width": "224px",
                   "background": "linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)",
                   "color": "white",
-                  "padding": "20px",
+                  "padding": "44px 20px 20px 20px",
                   "overflow-y": "auto",
                   "display": "flex",
                   "flex-direction": "column"
@@ -3474,9 +3486,11 @@
                 ],
                 "style": {
                   "margin-top": "0",
-                  "color": "#333",
-                  "font-size": "32px",
-                  "margin-bottom": "10px"
+                  "color": "#251e49",
+                  "font-size": "42px",
+                  "margin-bottom": "10px",
+                  "font-family": "Georgia, serif",
+                  "letter-spacing": "-1px"
                 }
               },
               {
@@ -3484,8 +3498,10 @@
                   "#i14uya"
                 ],
                 "style": {
-                  "color": "#666",
-                  "margin-bottom": "30px"
+                  "color": "#585673",
+                  "font-size": "16px",
+                  "line-height": "24px",
+                  "margin": "0 0 32px 0"
                 }
               },
               {
@@ -3503,9 +3519,10 @@
                 ],
                 "style": {
                   "flex": "1",
-                  "padding": "40px",
+                  "padding": "52px 40px 40px 40px",
                   "overflow-y": "auto",
-                  "background": "#f5f5f5"
+                  "background": "#f5f5f5",
+                  "background-color": "#f5f5fc"
                 }
               },
               {
@@ -3523,10 +3540,12 @@
                   "#i1vr4y"
                 ],
                 "style": {
-                  "margin-top": "0",
-                  "font-size": "24px",
-                  "margin-bottom": "30px",
-                  "font-weight": "bold"
+                  "font-size": "22px",
+                  "font-weight": "bold",
+                  "letter-spacing": "2px",
+                  "margin": "0px 0 42px 0",
+                  "padding": "0 0 0 12px",
+                  "color": "#f4efff"
                 }
               },
               {
@@ -3548,13 +3567,15 @@
                   "#izx0xs"
                 ],
                 "style": {
-                  "color": "white",
+                  "color": "#473082",
                   "text-decoration": "none",
-                  "padding": "10px 15px",
+                  "padding": "13px 15px 13px 15px",
                   "display": "block",
                   "background": "rgba(255,255,255,0.2)",
-                  "border-radius": "4px",
-                  "margin-bottom": "5px"
+                  "border-radius": "10px 10px 10px 10px",
+                  "margin-bottom": "5px",
+                  "background-color": "#ffffff",
+                  "font-weight": "700"
                 }
               },
               {
@@ -3599,10 +3620,10 @@
                   "#ii558l"
                 ],
                 "style": {
-                  "width": "250px",
+                  "width": "224px",
                   "background": "linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)",
                   "color": "white",
-                  "padding": "20px",
+                  "padding": "44px 20px 20px 20px",
                   "overflow-y": "auto",
                   "display": "flex",
                   "flex-direction": "column"
@@ -3614,9 +3635,11 @@
                 ],
                 "style": {
                   "margin-top": "0",
-                  "color": "#333",
-                  "font-size": "32px",
-                  "margin-bottom": "10px"
+                  "color": "#251e49",
+                  "font-size": "42px",
+                  "margin-bottom": "10px",
+                  "font-family": "Georgia, serif",
+                  "letter-spacing": "-1px"
                 }
               },
               {
@@ -3624,8 +3647,10 @@
                   "#iay198"
                 ],
                 "style": {
-                  "color": "#666",
-                  "margin-bottom": "30px"
+                  "color": "#585673",
+                  "font-size": "16px",
+                  "line-height": "24px",
+                  "margin": "0 0 32px 0"
                 }
               },
               {
@@ -3643,9 +3668,10 @@
                 ],
                 "style": {
                   "flex": "1",
-                  "padding": "40px",
+                  "padding": "52px 40px 40px 40px",
                   "overflow-y": "auto",
-                  "background": "#f5f5f5"
+                  "background": "#f5f5f5",
+                  "background-color": "#f5f5fc"
                 }
               },
               {
@@ -3663,10 +3689,12 @@
                   "#icrdwn"
                 ],
                 "style": {
-                  "margin-top": "0",
-                  "font-size": "24px",
-                  "margin-bottom": "30px",
-                  "font-weight": "bold"
+                  "font-size": "22px",
+                  "font-weight": "bold",
+                  "letter-spacing": "2px",
+                  "margin": "0px 0 42px 0",
+                  "padding": "0 0 0 12px",
+                  "color": "#f4efff"
                 }
               },
               {
@@ -3702,13 +3730,15 @@
                   "#iavso1"
                 ],
                 "style": {
-                  "color": "white",
+                  "color": "#473082",
                   "text-decoration": "none",
-                  "padding": "10px 15px",
+                  "padding": "13px 15px 13px 15px",
                   "display": "block",
                   "background": "rgba(255,255,255,0.2)",
-                  "border-radius": "4px",
-                  "margin-bottom": "5px"
+                  "border-radius": "10px 10px 10px 10px",
+                  "margin-bottom": "5px",
+                  "background-color": "#ffffff",
+                  "font-weight": "700"
                 }
               },
               {
@@ -3739,10 +3769,10 @@
                   "#isqxgx"
                 ],
                 "style": {
-                  "width": "250px",
+                  "width": "224px",
                   "background": "linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)",
                   "color": "white",
-                  "padding": "20px",
+                  "padding": "44px 20px 20px 20px",
                   "overflow-y": "auto",
                   "display": "flex",
                   "flex-direction": "column"
@@ -3754,9 +3784,11 @@
                 ],
                 "style": {
                   "margin-top": "0",
-                  "color": "#333",
-                  "font-size": "32px",
-                  "margin-bottom": "10px"
+                  "color": "#251e49",
+                  "font-size": "42px",
+                  "margin-bottom": "10px",
+                  "font-family": "Georgia, serif",
+                  "letter-spacing": "-1px"
                 }
               },
               {
@@ -3764,8 +3796,10 @@
                   "#io87lg"
                 ],
                 "style": {
-                  "color": "#666",
-                  "margin-bottom": "30px"
+                  "color": "#585673",
+                  "font-size": "16px",
+                  "line-height": "24px",
+                  "margin": "0 0 32px 0"
                 }
               },
               {
@@ -3815,9 +3849,10 @@
                 ],
                 "style": {
                   "flex": "1",
-                  "padding": "40px",
+                  "padding": "52px 40px 40px 40px",
                   "overflow-y": "auto",
-                  "background": "#f5f5f5"
+                  "background": "#f5f5f5",
+                  "background-color": "#f5f5fc"
                 }
               },
               {
@@ -3850,13 +3885,24 @@
                   "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
                   "transition": "background 0.2s"
                 }
+              },
+              {
+                "selectors": [
+                  "has-data-binding"
+                ],
+                "style": {
+                  "background-color": "#ffffff",
+                  "border-radius": "16px 16px 16px 16px",
+                  "padding": "22px 22px 22px 22px",
+                  "border": "1px solid #e3e2ef"
+                }
               }
             ],
             "assets": [],
             "symbols": [],
             "version": "0.21.13"
           },
-          "lastUpdate": "2026-12-06T14:50:28.438Z"
+          "lastUpdate": "2026-12-19T15:03:50.447Z"
         }
       ],
       "AgentDiagram": [
