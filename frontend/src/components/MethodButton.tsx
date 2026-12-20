@@ -1,6 +1,9 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
+import { API_BASE_URL } from "../api/generated/client";
 import { useTableContext } from "../contexts/TableContext";
+import { notifyDataChanged } from "./runtime/dataVersion";
+import { humanize } from "./runtime/humanize";
 
 export interface MethodParameter {
   name: string;
@@ -18,6 +21,8 @@ export interface MethodButtonProps {
   endpoint?: string;
   isInstanceMethod?: boolean;
   instanceSourceTableId?: string;
+  // Asked before the method runs (the button's "Confirmation required")
+  confirmMessage?: string;
   
   // Legacy props (kept for backwards compatibility)
   entityType?: string;
@@ -75,6 +80,7 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
   endpoint: endpointProp,
   isInstanceMethod = false,
   instanceSourceTableId,
+  confirmMessage,
   entityType,
   entityId,
   methodName,
@@ -86,7 +92,7 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
   onError,
   className = "",
   style = {},
-  backendUrl = import.meta.env.VITE_API_URL || "http://localhost:8000",
+  backendUrl = API_BASE_URL,
 }) => {
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<any>(null);
@@ -211,6 +217,7 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
   }, [showModal, parameters, backendUrl]);
 
   const handleExecute = async () => {
+    if (confirmMessage && !window.confirm(confirmMessage)) return;
     setLoading(true);
     setError(null);
     setResult(null);
@@ -292,11 +299,8 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
         setShowResultModal(true);
       }
       
-      // Refresh the source table if this is an instance method
-      if (isInstanceMethod && instanceSourceTableId) {
-        console.log(`[MethodButton] Refreshing table: ${instanceSourceTableId}`);
-        tableContext.refreshTable(instanceSourceTableId);
-      }
+      // The method may have changed records: reload what the page shows
+      notifyDataChanged();
       
       if (onSuccess) {
         onSuccess(response.data);
@@ -318,8 +322,12 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
       // Handle different error response formats
       let errorMessage = "Error executing method";
       const statusCode = err.response?.status;
+      // 501: the method is modeled without an implementation; the backend's detail addresses developers
+      const notImplemented = statusCode === 501;
       
-      if (err.response?.data) {
+      if (notImplemented) {
+        errorMessage = "This action is not available yet.";
+      } else if (err.response?.data) {
         const data = err.response.data;
         
         // Try to extract error message from various formats
@@ -361,7 +369,7 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
       }
       
       // Add status code prefix for server errors if not already included
-      if (statusCode && statusCode >= 500 && !errorMessage.includes(String(statusCode))) {
+      if (!notImplemented && statusCode && statusCode >= 500 && !errorMessage.includes(String(statusCode))) {
         errorMessage = `Server Error (${statusCode}): ${errorMessage}`;
       }
       
@@ -427,7 +435,7 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
               boxSizing: "border-box",
             }}
           >
-            <option value="">-- Select {param.name} --</option>
+            <option value="">-- Select {humanize(param.name)} --</option>
             {options.map((option: any) => {
               const optionId = option?.id ?? option?.ID ?? option?.Id;
               if (optionId === undefined || optionId === null) {
@@ -466,7 +474,7 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
             boxSizing: "border-box",
           }}
         >
-          <option value="">-- Select {param.name} --</option>
+          <option value="">-- Select {humanize(param.name)} --</option>
           {(param.options || []).map((option) => (
             <option key={option} value={option}>
               {option}
@@ -686,7 +694,7 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
 
       {/* Result popup */}
       {showResultModal && (
-        <div style={{
+        <div className="bsr-runtime" style={{
           position: "fixed",
           top: 0,
           left: 0,
@@ -766,7 +774,7 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
 
       {/* Parameter input modal */}
       {showModal && (
-        <div style={{
+        <div className="bsr-runtime" style={{
           position: "fixed",
           top: 0,
           left: 0,
@@ -825,13 +833,8 @@ export const MethodButton: React.FC<MethodButtonProps> = ({
                     color: "#334155",
                     fontSize: "14px"
                   }}>
-                    {param.name}
+                    {humanize(param.name)}
                     {param.required && <span style={{ color: "#ef4444", marginLeft: "4px" }}>*</span>}
-                    {param.type && (
-                      <span style={{ fontSize: "11px", color: "#64748b", marginLeft: "6px", fontWeight: 400 }}>
-                        ({param.type})
-                      </span>
-                    )}
                     {param.default !== undefined && (
                       <span style={{ fontSize: "11px", color: "#64748b", marginLeft: "6px", fontWeight: 400 }}>
                         {" "}default: {String(param.default)}

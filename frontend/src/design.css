@@ -1,3 +1,22 @@
+/* A design is written against the browser's defaults, which the Tailwind reset
+   imported by index.css (layer base) removes. Restore the ones a page shows:
+   the sizes and weights of headings and the look of a plain button. The rules
+   stay in that layer, so the design's own rules and utility classes win; text
+   colour keeps inheriting, and the runtime components (.bsr-runtime: tables,
+   charts, maps, dialogs) keep their own look. */
+@layer base {
+  .app-main :is(h1, h2, h3, h4, h5, h6):not(.bsr-runtime *) {
+    font-size: revert;
+    font-weight: revert;
+  }
+  .app-main button:not(.bsr-runtime *) {
+    background-color: revert;
+    border: revert;
+    border-radius: revert;
+    padding: revert;
+  }
+}
+
 /* Design stylesheet carried over from the GUI model (GUIModel.stylesheet). */
 *{box-sizing:border-box}
 :root{--ds-primary:#2563eb;--ds-secondary:#475569;--ds-accent:#0ea5e9;--ds-surface:#ffffff;--ds-background:#f8fafc;--ds-text:#0f172a;--ds-muted:#64748b;--ds-border:#e2e8f0;--ds-radius:8px;--ds-shadow:0 2px 8px rgba(15, 23, 42, 0.08);--ds-space-md:1rem;--ds-space-lg:1.5rem;--ds-font:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;--ds-font-heading:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif}
@@ -34,3 +53,4 @@
 .ds-input{width:100%;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;background-color:rgb(255, 255, 255);border-top-width:1px;border-right-width:1px;border-bottom-width:1px;border-left-width:1px;border-top-style:solid;border-right-style:solid;border-bottom-style:solid;border-left-style:solid;border-top-color:rgb(226, 232, 240);border-right-color:rgb(226, 232, 240);border-bottom-color:rgb(226, 232, 240);border-left-color:rgb(226, 232, 240);border-image-source:none;border-image-slice:100%;border-image-width:1;border-image-outset:0;border-image-repeat:stretch;border-top-left-radius:8px;border-top-right-radius:8px;border-bottom-right-radius:8px;border-bottom-left-radius:8px;color:rgb(15, 23, 42);font-family:Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;font-size:1rem}
 .ds-input:focus{outline-color:initial;outline-style:none;outline-width:initial;border-top-color:rgb(37, 99, 235);border-right-color:rgb(37, 99, 235);border-bottom-color:rgb(37, 99, 235);border-left-color:rgb(37, 99, 235);box-shadow:rgba(37, 99, 235, 0.15) 0px 0px 0px 3px}
 .ds-footer{background-color:rgb(71, 85, 105);color:rgb(255, 255, 255);padding-top:2.5rem;padding-right:1rem;padding-bottom:2.5rem;padding-left:1rem;font-size:0.875rem}
+.has-data-binding{background-color:#ffffff;border-radius:16px 16px 16px 16px;padding:22px 22px 22px 22px;border:1px solid #e3e2ef}
