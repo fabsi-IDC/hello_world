@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { PageExtras } from "../extensions.runtime";
-import { TableBlock } from "../components/runtime/TableBlock";
+import { DemoDirectory } from "../components/DemoDirectory";
 
 const Project: React.FC = () => {
   return (
@@ -58,105 +58,7 @@ const Project: React.FC = () => {
             </div>
           </div>
           <div id="g1panel">
-            <h2 id="g1heading">
-              <span id="g1marker" />
-              Project directory
-            </h2>
-            <div id="g1scroll">
-              <TableBlock id="table-project-4" className="has-data-binding" styles={{"width": "100%", "minHeight": "400px"}} title="Project directory" options={{
-            "showHeader": true,
-            "stripedRows": false,
-            "showPagination": true,
-            "rowsPerPage": 5,
-            "actionButtons": true,
-            "columns": [
-              {
-                "label": "Title",
-                "column_type": "field",
-                "field": "title",
-                "type": "str",
-                "required": true
-              },
-              {
-                "label": "Project ID",
-                "column_type": "field",
-                "field": "id",
-                "type": "int",
-                "required": true
-              },
-              {
-                "label": "Status",
-                "column_type": "field",
-                "field": "status",
-                "type": "str",
-                "required": true
-              },
-              {
-                "label": "Deadline",
-                "column_type": "field",
-                "field": "deadline",
-                "type": "str",
-                "required": true
-              }
-            ],
-            "formColumns": [
-              {
-                "column_type": "field",
-                "field": "title",
-                "label": "title",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "description",
-                "label": "description",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "project_type",
-                "label": "project_type",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "start_date",
-                "label": "start_date",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "deadline",
-                "label": "deadline",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "status",
-                "label": "status",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              }
-            ]
-          }} dataBinding={{"entity": "Project", "endpoint": "/project/", "row_key_fields": ["id"]}} />
-            </div>
+            <DemoDirectory kind="project" heading="Project directory" index={1} />
           </div>
         </main>
       </div>

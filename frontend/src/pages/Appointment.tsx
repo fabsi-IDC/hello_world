@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { PageExtras } from "../extensions.runtime";
-import { TableBlock } from "../components/runtime/TableBlock";
+import { DemoDirectory } from "../components/DemoDirectory";
 
 const Appointment: React.FC = () => {
   return (
@@ -58,131 +58,7 @@ const Appointment: React.FC = () => {
             </div>
           </div>
           <div id="g0panel">
-            <h2 id="g0heading">
-              <span id="g0marker" />
-              Project schedule
-            </h2>
-            <div id="g0scroll">
-              <TableBlock id="table-appointment-3" className="has-data-binding" styles={{"width": "100%", "minHeight": "400px"}} title="Project schedule" options={{
-            "showHeader": true,
-            "stripedRows": false,
-            "showPagination": true,
-            "rowsPerPage": 5,
-            "actionButtons": true,
-            "columns": [
-              {
-                "label": "Name",
-                "column_type": "field",
-                "field": "name",
-                "type": "str",
-                "required": true
-              },
-              {
-                "label": "Description",
-                "column_type": "field",
-                "field": "description",
-                "type": "str",
-                "required": true
-              },
-              {
-                "label": "Type",
-                "column_type": "field",
-                "field": "type",
-                "type": "enum",
-                "options": [
-                  "deadline",
-                  "meeting",
-                  "groupMeeting",
-                  "template"
-                ],
-                "required": true
-              },
-              {
-                "label": "Start",
-                "column_type": "field",
-                "field": "start",
-                "type": "str",
-                "required": true
-              },
-              {
-                "label": "End",
-                "column_type": "field",
-                "field": "end",
-                "type": "str",
-                "required": true
-              },
-              {
-                "label": "Project ID",
-                "column_type": "field",
-                "field": "projectId",
-                "type": "str",
-                "required": true
-              }
-            ],
-            "formColumns": [
-              {
-                "column_type": "field",
-                "field": "name",
-                "label": "name",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "description",
-                "label": "description",
-                "type": "str",
-                "required": false,
-                "defaultValue": null,
-                "nullable": true
-              },
-              {
-                "column_type": "field",
-                "field": "type",
-                "label": "type",
-                "type": "enum",
-                "required": true,
-                "defaultValue": null,
-                "options": [
-                  "deadline",
-                  "meeting",
-                  "groupMeeting",
-                  "template"
-                ],
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "start",
-                "label": "start",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "end",
-                "label": "end",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              },
-              {
-                "column_type": "field",
-                "field": "projectId",
-                "label": "projectId",
-                "type": "str",
-                "required": true,
-                "defaultValue": null,
-                "nullable": false
-              }
-            ]
-          }} dataBinding={{"entity": "Appointment", "endpoint": "/appointment/", "row_key_fields": ["id"]}} />
-            </div>
+            <DemoDirectory kind="appointment" heading="Project schedule" index={0} />
           </div>
         </main>
       </div>

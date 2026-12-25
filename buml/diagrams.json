@@ -1923,24 +1923,6 @@
                                   },
                                   "components": [
                                     {
-                                      "tagName": "h2",
-                                      "attributes": {
-                                        "id": "g0heading"
-                                      },
-                                      "components": [
-                                        {
-                                          "tagName": "span",
-                                          "attributes": {
-                                            "id": "g0marker"
-                                          }
-                                        },
-                                        {
-                                          "type": "textnode",
-                                          "content": "Project schedule"
-                                        }
-                                      ]
-                                    },
-                                    {
                                       "tagName": "div",
                                       "attributes": {
                                         "id": "g0scroll"
@@ -2371,24 +2353,6 @@
                                   },
                                   "components": [
                                     {
-                                      "tagName": "h2",
-                                      "attributes": {
-                                        "id": "g1heading"
-                                      },
-                                      "components": [
-                                        {
-                                          "tagName": "span",
-                                          "attributes": {
-                                            "id": "g1marker"
-                                          }
-                                        },
-                                        {
-                                          "type": "textnode",
-                                          "content": "Project directory"
-                                        }
-                                      ]
-                                    },
-                                    {
                                       "tagName": "div",
                                       "attributes": {
                                         "id": "g1scroll"
@@ -2795,24 +2759,6 @@
                                   },
                                   "components": [
                                     {
-                                      "tagName": "h2",
-                                      "attributes": {
-                                        "id": "g2heading"
-                                      },
-                                      "components": [
-                                        {
-                                          "tagName": "span",
-                                          "attributes": {
-                                            "id": "g2marker"
-                                          }
-                                        },
-                                        {
-                                          "type": "textnode",
-                                          "content": "User directory"
-                                        }
-                                      ]
-                                    },
-                                    {
                                       "tagName": "div",
                                       "attributes": {
                                         "id": "g2scroll"
@@ -2960,14 +2906,14 @@
                                     },
                                     {
                                       "type": "action-button",
-                                      "content": "+ editProject",
+                                      "content": "Edit project",
                                       "style": "",
                                       "classes": [
                                         "action-button-component"
                                       ],
                                       "attributes": {
                                         "type": "button",
-                                        "data-button-label": "+ editProject",
+                                        "data-button-label": "Edit project",
                                         "data-action-type": "run-method",
                                         "data-method-class": "class_n86tmatqd_mwrtel4b_c52",
                                         "data-method": "method_8j70capyv_mwrtel4b_oet",
@@ -2975,10 +2921,10 @@
                                         "id": "i0nf81",
                                         "data-confirmation": "false",
                                         "data-confirmation-message": "Are you sure?",
-                                        "button-label": "+ editProject",
+                                        "button-label": "Edit project",
                                         "data-method-name": "method_8j70capyv_mwrtel4b_oet"
                                       },
-                                      "button-label": "+ editProject",
+                                      "button-label": "Edit project",
                                       "action-type": "run-method",
                                       "method-class": "class_n86tmatqd_mwrtel4b_c52",
                                       "method": "method_8j70capyv_mwrtel4b_oet",
@@ -2986,31 +2932,31 @@
                                       "components": [
                                         {
                                           "type": "textnode",
-                                          "content": "+ editProject"
+                                          "content": "Edit project"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "action-button",
-                                      "content": "+ createProject",
+                                      "content": "Create project",
                                       "style": "",
                                       "classes": [
                                         "action-button-component"
                                       ],
                                       "attributes": {
                                         "type": "button",
-                                        "data-button-label": "+ editProject",
+                                        "data-button-label": "Create project",
                                         "data-action-type": "run-method",
                                         "data-method-class": "class_n86tmatqd_mwrtel4b_c52",
-                                        "data-method": "method_8j70capyv_mwrtel4b_oet",
+                                        "data-method": "5efe041a-35ed-40e9-980a-44987b33b265",
                                         "data-instance-source": "table-user-5",
                                         "id": "i0nf81-2",
                                         "data-confirmation": "false",
                                         "data-confirmation-message": "Are you sure?",
-                                        "button-label": "+ createProject",
+                                        "button-label": "Create project",
                                         "data-method-name": "5efe041a-35ed-40e9-980a-44987b33b265"
                                       },
-                                      "button-label": "+ createProject",
+                                      "button-label": "Create project",
                                       "action-type": "run-method",
                                       "method-class": "class_n86tmatqd_mwrtel4b_c52",
                                       "method": "5efe041a-35ed-40e9-980a-44987b33b265",
@@ -3018,7 +2964,7 @@
                                       "components": [
                                         {
                                           "type": "textnode",
-                                          "content": "+ createProject"
+                                          "content": "Create project"
                                         }
                                       ]
                                     }
@@ -3483,31 +3429,6 @@
               },
               {
                 "selectors": [
-                  "#g0heading"
-                ],
-                "style": {
-                  "display": "flex",
-                  "align-items": "center",
-                  "gap": "10px",
-                  "font-size": "20px",
-                  "letter-spacing": "-0.5px",
-                  "font-weight": "680",
-                  "margin": "0 0 20px"
-                }
-              },
-              {
-                "selectors": [
-                  "#g0marker"
-                ],
-                "style": {
-                  "background": "#593bb7",
-                  "height": "20px",
-                  "width": "5px",
-                  "border-radius": "4px"
-                }
-              },
-              {
-                "selectors": [
                   "#g0scroll"
                 ],
                 "style": {
@@ -3914,31 +3835,6 @@
               },
               {
                 "selectors": [
-                  "#g1heading"
-                ],
-                "style": {
-                  "display": "flex",
-                  "align-items": "center",
-                  "gap": "10px",
-                  "font-size": "20px",
-                  "letter-spacing": "-0.5px",
-                  "font-weight": "680",
-                  "margin": "0 0 20px"
-                }
-              },
-              {
-                "selectors": [
-                  "#g1marker"
-                ],
-                "style": {
-                  "background": "#126b60",
-                  "height": "20px",
-                  "width": "5px",
-                  "border-radius": "4px"
-                }
-              },
-              {
-                "selectors": [
                   "#g1scroll"
                 ],
                 "style": {
@@ -4341,31 +4237,6 @@
                   "background": "white",
                   "padding": "clamp(14px,2.1vw,30px)",
                   "box-shadow": "0 4px 14px #20154106"
-                }
-              },
-              {
-                "selectors": [
-                  "#g2heading"
-                ],
-                "style": {
-                  "display": "flex",
-                  "align-items": "center",
-                  "gap": "10px",
-                  "font-size": "20px",
-                  "letter-spacing": "-0.5px",
-                  "font-weight": "680",
-                  "margin": "0 0 20px"
-                }
-              },
-              {
-                "selectors": [
-                  "#g2marker"
-                ],
-                "style": {
-                  "background": "#a24131",
-                  "height": "20px",
-                  "width": "5px",
-                  "border-radius": "4px"
                 }
               },
               {
