@@ -1,59 +1,69 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { PageExtras } from "../extensions.runtime";
 import { TableBlock } from "../components/runtime/TableBlock";
 
 const Appointment: React.FC = () => {
-  const navigate = useNavigate();
   return (
     <div id="page-appointment-3">
-    <div id="ipw6az" style={{"height": "100vh", "fontFamily": "Arial, sans-serif", "display": "flex"}}>
-      <nav id="i392pq" style={{
-          "width": "224px",
-          "padding": "44px 20px 20px 20px",
-          "display": "flex",
-          "overflowY": "auto",
-          "background": "linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)",
-          "color": "white",
-          "flexDirection": "column"
-        }}>
-        <h2 id="iyr5v4" style={{"padding": "0 0 0 12px", "margin": "0px 0 42px 0", "fontSize": "22px", "fontWeight": "bold", "letterSpacing": "2px", "color": "#f4efff"}}>{"✦ BESSER"}</h2>
-        <div id="ia33ns" style={{"display": "flex", "flexDirection": "column", "flex": "1"}}>
-          <a id="irzqof" style={{
-              "padding": "13px 15px 13px 15px",
-              "fontWeight": "700",
-              "textDecoration": "none",
-              "marginBottom": "5px",
-              "display": "block",
-              "background": "#ffffff",
-              "color": "#473082",
-              "borderRadius": "10px 10px 10px 10px"
-            }} onClick={(e) => { if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; e.preventDefault(); navigate("/appointment"); }} href="/appointment">{"Appointment"}</a>
-          <a id="iobrmw" style={{
-              "padding": "10px 15px",
-              "textDecoration": "none",
-              "marginBottom": "5px",
-              "display": "block",
-              "background": "transparent",
-              "color": "white",
-              "borderRadius": "4px"
-            }} onClick={(e) => { if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; e.preventDefault(); navigate("/project"); }} href="/project">{"Project"}</a>
-          <a id="i8rbqi" style={{
-              "padding": "10px 15px",
-              "textDecoration": "none",
-              "marginBottom": "5px",
-              "display": "block",
-              "background": "transparent",
-              "color": "white",
-              "borderRadius": "4px"
-            }} onClick={(e) => { if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; e.preventDefault(); navigate("/user"); }} href="/user">{"User"}</a>
-        </div>
-        <p id="iyuz1c" style={{"fontSize": "11px", "paddingTop": "20px", "marginTop": "auto", "textAlign": "center", "opacity": "0.8", "borderTop": "1px solid rgba(255,255,255,0.2)"}}>{"© 2026 BESSER. All rights reserved."}</p>
-      </nav>
-      <main id="i6nrxl" style={{"padding": "52px 40px 40px 40px", "overflowY": "auto", "background": "#f5f5fc", "flex": "1"}}>
-        <h1 id="i72o4l" style={{"fontSize": "42px", "fontFamily": "Georgia, serif", "letterSpacing": "-1px", "marginTop": "0", "marginBottom": "10px", "color": "#251e49"}}>{"Appointments"}</h1>
-        <p id="i14uya" style={{"margin": "0 0 32px 0", "fontSize": "16px", "lineHeight": "24px", "color": "#585673"}}>{"Filter by project or sort by start time to plan your team’s schedule."}</p>
-        <TableBlock id="table-appointment-3" className="has-data-binding" styles={{"width": "100%", "minHeight": "400px"}} title="Project schedule" options={{
+      <div id="ipw6az">
+        <nav id="i392pq">
+          <h2 id="iyr5v4">
+            <span id="g0logo">
+              ✳
+            </span>
+            Besser+n8n
+          </h2>
+          <div id="ia33ns">
+            <Link to="/appointment" id="irzqof">
+              Appointments
+            </Link>
+            <Link to="/project" id="iobrmw">
+              Projects
+            </Link>
+            <Link to="/user" id="i8rbqi">
+              Users
+            </Link>
+          </div>
+          <div id="iyuz1c">
+            Student workspace
+          </div>
+        </nav>
+        <main id="i6nrxl">
+          <div id="g0banner">
+            <div id="g0art" aria-hidden="true">
+              <div id="g0sun" />
+              <div id="g0arc0" />
+              <div id="g0arc1" />
+              <div id="g0arc2" />
+              <div id="g0arc3" />
+              <div id="g0arc4" />
+              <div id="g0arc5" />
+              <div id="g0arc6" />
+              <div id="g0arc7" />
+              <div id="g0arc8" />
+              <div id="g0arc9" />
+              <div id="g0hill" />
+            </div>
+            <div id="g0copy">
+              <div id="g0over">
+                STUDENT PROJECTS   /   SCHEDULE
+              </div>
+              <h1 id="i72o4l">
+                Appointments
+              </h1>
+              <p id="i14uya">
+                Plan meetings and track deadlines across your projects.
+              </p>
+            </div>
+          </div>
+          <div id="g0panel">
+            <h2 id="g0heading">
+              <span id="g0marker" />
+              Project schedule
+            </h2>
+            <div id="g0scroll">
+              <TableBlock id="table-appointment-3" className="has-data-binding" styles={{"width": "100%", "minHeight": "400px"}} title="Project schedule" options={{
             "showHeader": true,
             "stripedRows": false,
             "showPagination": true,
@@ -172,8 +182,10 @@ const Appointment: React.FC = () => {
               }
             ]
           }} dataBinding={{"entity": "Appointment", "endpoint": "/appointment/", "row_key_fields": ["id"]}} />
-      </main>
-    </div>
+            </div>
+          </div>
+        </main>
+      </div>
       <PageExtras page="Appointment" />
     </div>
   );

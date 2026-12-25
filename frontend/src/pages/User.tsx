@@ -1,60 +1,70 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { PageExtras } from "../extensions.runtime";
 import { TableBlock } from "../components/runtime/TableBlock";
 import { MethodButton } from "../components/MethodButton";
 
 const User: React.FC = () => {
-  const navigate = useNavigate();
   return (
     <div id="page-user-5">
-    <div id="iagnzz" style={{"height": "100vh", "fontFamily": "Arial, sans-serif", "display": "flex"}}>
-      <nav id="isqxgx" style={{
-          "width": "224px",
-          "padding": "44px 20px 20px 20px",
-          "display": "flex",
-          "overflowY": "auto",
-          "background": "linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)",
-          "color": "white",
-          "flexDirection": "column"
-        }}>
-        <h2 id="icrdwn" style={{"padding": "0 0 0 12px", "margin": "0px 0 42px 0", "fontSize": "22px", "fontWeight": "bold", "letterSpacing": "2px", "color": "#f4efff"}}>{"✦ BESSER"}</h2>
-        <div id="inu8v8" style={{"display": "flex", "flexDirection": "column", "flex": "1"}}>
-          <a id="icptux" style={{
-              "padding": "10px 15px",
-              "textDecoration": "none",
-              "marginBottom": "5px",
-              "display": "block",
-              "background": "transparent",
-              "color": "white",
-              "borderRadius": "4px"
-            }} onClick={(e) => { if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; e.preventDefault(); navigate("/appointment"); }} href="/appointment">{"Appointment"}</a>
-          <a id="icv4xa" style={{
-              "padding": "10px 15px",
-              "textDecoration": "none",
-              "marginBottom": "5px",
-              "display": "block",
-              "background": "transparent",
-              "color": "white",
-              "borderRadius": "4px"
-            }} onClick={(e) => { if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; e.preventDefault(); navigate("/project"); }} href="/project">{"Project"}</a>
-          <a id="iavso1" style={{
-              "padding": "13px 15px 13px 15px",
-              "fontWeight": "700",
-              "textDecoration": "none",
-              "marginBottom": "5px",
-              "display": "block",
-              "background": "#ffffff",
-              "color": "#473082",
-              "borderRadius": "10px 10px 10px 10px"
-            }} onClick={(e) => { if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; e.preventDefault(); navigate("/user"); }} href="/user">{"User"}</a>
-        </div>
-        <p id="imo7oi" style={{"fontSize": "11px", "paddingTop": "20px", "marginTop": "auto", "textAlign": "center", "opacity": "0.8", "borderTop": "1px solid rgba(255,255,255,0.2)"}}>{"© 2026 BESSER. All rights reserved."}</p>
-      </nav>
-      <main id="ihp1yu" style={{"padding": "52px 40px 40px 40px", "overflowY": "auto", "background": "#f5f5fc", "flex": "1"}}>
-        <h1 id="i0l81h" style={{"fontSize": "42px", "fontFamily": "Georgia, serif", "letterSpacing": "-1px", "marginTop": "0", "marginBottom": "10px", "color": "#251e49"}}>{"Users"}</h1>
-        <p id="io87lg" style={{"margin": "0 0 32px 0", "fontSize": "16px", "lineHeight": "24px", "color": "#585673"}}>{"Find team members by username or email address."}</p>
-        <TableBlock id="table-user-5" className="has-data-binding" styles={{"width": "100%", "minHeight": "400px"}} title="Team directory" options={{
+      <div id="iagnzz">
+        <nav id="isqxgx">
+          <h2 id="icrdwn">
+            <span id="g2logo">
+              ✳
+            </span>
+            Besser+n8n
+          </h2>
+          <div id="inu8v8">
+            <Link to="/appointment" id="icptux">
+              Appointments
+            </Link>
+            <Link to="/project" id="icv4xa">
+              Projects
+            </Link>
+            <Link to="/user" id="iavso1">
+              Users
+            </Link>
+          </div>
+          <div id="imo7oi">
+            Student workspace
+          </div>
+        </nav>
+        <main id="ihp1yu">
+          <div id="g2banner">
+            <div id="g2art" aria-hidden="true">
+              <div id="g2sun" />
+              <div id="g2arc0" />
+              <div id="g2arc1" />
+              <div id="g2arc2" />
+              <div id="g2arc3" />
+              <div id="g2arc4" />
+              <div id="g2arc5" />
+              <div id="g2arc6" />
+              <div id="g2arc7" />
+              <div id="g2arc8" />
+              <div id="g2arc9" />
+              <div id="g2hill" />
+            </div>
+            <div id="g2copy">
+              <div id="g2over">
+                STUDENT PROJECTS   /   PEOPLE
+              </div>
+              <h1 id="i0l81h">
+                Users
+              </h1>
+              <p id="io87lg">
+                Find people by name, username or email address.
+              </p>
+            </div>
+          </div>
+          <div id="g2panel">
+            <h2 id="g2heading">
+              <span id="g2marker" />
+              User directory
+            </h2>
+            <div id="g2scroll">
+              <TableBlock id="table-user-5" className="has-data-binding" styles={{"width": "100%", "minHeight": "400px"}} title="Team directory" options={{
             "showHeader": true,
             "stripedRows": false,
             "showPagination": true,
@@ -176,42 +186,17 @@ const User: React.FC = () => {
               }
             ]
           }} dataBinding={{"entity": "User", "endpoint": "/user/", "row_key_fields": ["id"]}} />
-        <div id="i1iqzv" style={{"marginTop": "20px", "display": "flex", "flexWrap": "wrap", "gap": "10px"}}>
-          <MethodButton id="i0nf81" className="action-button-component" style={{
-              "padding": "6px 14px",
-              "fontSize": "13px",
-              "fontWeight": "600",
-              "textDecoration": "none",
-              "letterSpacing": "0.01em",
-              "display": "flex",
-              "cursor": "pointer",
-              "transition": "background 0.2s",
-              "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
-              "color": "#fff",
-              "borderRadius": "4px",
-              "border": "none",
-              "boxShadow": "0 1px 4px rgba(37,99,235,0.10)",
-              "alignItems": "center"
-            }} endpoint="/user/{user_id}/methods/editProject/" label="+ editProject" parameters={[{"name": "project", "type": "Project", "required": true, "inputKind": "lookup", "entity": "Project", "lookupField": "title"}]} isInstanceMethod={true} instanceSourceTableId="table-user-5" />
-          <MethodButton id="i0nf81-2" className="action-button-component" style={{
-              "padding": "6px 14px",
-              "fontSize": "13px",
-              "fontWeight": "600",
-              "textDecoration": "none",
-              "letterSpacing": "0.01em",
-              "display": "flex",
-              "cursor": "pointer",
-              "transition": "background 0.2s",
-              "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
-              "color": "#fff",
-              "borderRadius": "4px",
-              "border": "none",
-              "boxShadow": "0 1px 4px rgba(37,99,235,0.10)",
-              "alignItems": "center"
-            }} endpoint="/user/{user_id}/methods/createProject/" label="+ createProject" isInstanceMethod={true} instanceSourceTableId="table-user-5" />
-        </div>
-      </main>
-    </div>
+            </div>
+          </div>
+          <div id="i1iqzv">
+            <span id="g2help">
+              Select a user for project actions.
+            </span>
+            <MethodButton id="i0nf81" className="action-button-component" endpoint="/user/{user_id}/methods/editProject/" label="Edit project" parameters={[{"name": "project", "type": "Project", "required": true, "inputKind": "lookup", "entity": "Project", "lookupField": "title"}]} isInstanceMethod={true} instanceSourceTableId="table-user-5" />
+            <MethodButton id="i0nf81-2" className="action-button-component" endpoint="/user/{user_id}/methods/createProject/" label="Create project" isInstanceMethod={true} instanceSourceTableId="table-user-5" />
+          </div>
+        </main>
+      </div>
       <PageExtras page="User" />
     </div>
   );

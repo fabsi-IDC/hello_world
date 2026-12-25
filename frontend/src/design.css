@@ -54,3 +54,114 @@
 .ds-input:focus{outline-color:initial;outline-style:none;outline-width:initial;border-top-color:rgb(37, 99, 235);border-right-color:rgb(37, 99, 235);border-bottom-color:rgb(37, 99, 235);border-left-color:rgb(37, 99, 235);box-shadow:rgba(37, 99, 235, 0.15) 0px 0px 0px 3px}
 .ds-footer{background-color:rgb(71, 85, 105);color:rgb(255, 255, 255);padding-top:2.5rem;padding-right:1rem;padding-bottom:2.5rem;padding-left:1rem;font-size:0.875rem}
 .has-data-binding{background-color:#ffffff;border-radius:16px 16px 16px 16px;padding:22px 22px 22px 22px;border:1px solid #e3e2ef}
+
+/* Student workspace */
+body { margin: 0; background: #f8f8fb }
+a:focus-visible, button:focus-visible { outline: 3px solid #936af4; outline-offset: 3px }
+nav a:hover { text-decoration: underline; text-underline-offset: 5px }
+#ipw6az { background: #f8f8fb; min-height: 100vh; color: #211e36; font-family: Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size: 15px; line-height: 1.5 }
+#i392pq { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 4vw; padding: 16px max(4vw, calc((100% - 1140px) / 2)); background: white; border-bottom: 1px solid #e6e5ee }
+#iyr5v4 { font-size: 24px; letter-spacing: -1px; margin: 0; font-weight: 750; display: flex; align-items: center; gap: 10px }
+#g0logo { width: 32px; height: 32px; border-radius: 11px; background: #5236b5; color: white; display: grid; place-items: center; font-size: 23px; line-height: 1 }
+#ia33ns { display: flex; flex-wrap: wrap; gap: 4px }
+#irzqof { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; background: #eeeaff; color: #482aad }
+#iobrmw { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; color: #59596d }
+#i8rbqi { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; color: #59596d }
+#iyuz1c { display: none }
+#i6nrxl { width: 92%; max-width: 1140px; margin: 0 auto; padding: clamp(22px,3vw,46px) 0 60px }
+#g0banner { position: relative; overflow: hidden; border-radius: 22px; background: #e7e2ff; padding: clamp(24px,3.3vw,48px) }
+#g0copy { position: relative; z-index: 2; width: min(100%, max(235px, 63%)) }
+#g0over { font-size: 11px; font-weight: 750; letter-spacing: 2px; color: #593bb7 }
+#i72o4l { margin: 12px 0 10px; font-size: clamp(29px,4vw,54px); line-height: 1.1; letter-spacing: -0.045em; font-weight: 720 }
+#i14uya { font-size: clamp(14px,1.25vw,17px); margin: 0; color: #49465d; max-width: 440px }
+#g0art { position: absolute; bottom: 0; right: 0; width: clamp(0px, calc(80% - 268px), 37%); height: 100%; overflow: hidden }
+#g0sun { position: absolute; top: 14%; right: 16%; width: 21%; aspect-ratio: 1; border-radius: 50%; background: #ffad75 }
+#g0arc0 { position: absolute; left: 5%; top: 25%; width: 62%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc1 { position: absolute; left: 8%; top: 30%; width: 56%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc2 { position: absolute; left: 11%; top: 35%; width: 50%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc3 { position: absolute; left: 14%; top: 40%; width: 44%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc4 { position: absolute; left: 17%; top: 45%; width: 38%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc5 { position: absolute; left: 20%; top: 50%; width: 32%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc6 { position: absolute; left: 23%; top: 55%; width: 26%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc7 { position: absolute; left: 26%; top: 60%; width: 20%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc8 { position: absolute; left: 29%; top: 65%; width: 14%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0arc9 { position: absolute; left: 32%; top: 70%; width: 8%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #593bb7; transform: rotate(22deg) }
+#g0hill { position: absolute; width: 72%; height: 120%; right: -25%; top: 58%; border-radius: 50%; background: #593bb7 }
+#g0panel { margin-top: 26px; border-radius: 18px; border: 1px solid #e4e3ec; background: white; padding: clamp(14px,2.1vw,30px); box-shadow: 0 4px 14px #20154106 }
+#g0heading { display: flex; align-items: center; gap: 10px; font-size: 20px; letter-spacing: -0.5px; font-weight: 680; margin: 0 0 20px }
+#g0marker { background: #593bb7; height: 20px; width: 5px; border-radius: 4px }
+#g0scroll { overflow-x: auto; max-width: 100% }
+#table-appointment-3 { width: 100%; border-collapse: collapse; font-size: 14px; background: white }
+#imcoma { background: #f8f8fb; min-height: 100vh; color: #211e36; font-family: Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size: 15px; line-height: 1.5 }
+#ii558l { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 4vw; padding: 16px max(4vw, calc((100% - 1140px) / 2)); background: white; border-bottom: 1px solid #e6e5ee }
+#i1vr4y { font-size: 24px; letter-spacing: -1px; margin: 0; font-weight: 750; display: flex; align-items: center; gap: 10px }
+#g1logo { width: 32px; height: 32px; border-radius: 11px; background: #5236b5; color: white; display: grid; place-items: center; font-size: 23px; line-height: 1 }
+#iuerig { display: flex; flex-wrap: wrap; gap: 4px }
+#i8cweo { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; color: #59596d }
+#izx0xs { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; background: #eeeaff; color: #482aad }
+#ibfn5d { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; color: #59596d }
+#inmikd { display: none }
+#in6ngt { width: 92%; max-width: 1140px; margin: 0 auto; padding: clamp(22px,3vw,46px) 0 60px }
+#g1banner { position: relative; overflow: hidden; border-radius: 22px; background: #d7f3eb; padding: clamp(24px,3.3vw,48px) }
+#g1copy { position: relative; z-index: 2; width: min(100%, max(235px, 63%)) }
+#g1over { font-size: 11px; font-weight: 750; letter-spacing: 2px; color: #126b60 }
+#inic9f { margin: 12px 0 10px; font-size: clamp(29px,4vw,54px); line-height: 1.1; letter-spacing: -0.045em; font-weight: 720 }
+#iay198 { font-size: clamp(14px,1.25vw,17px); margin: 0; color: #49465d; max-width: 440px }
+#g1art { position: absolute; bottom: 0; right: 0; width: clamp(0px, calc(80% - 268px), 37%); height: 100%; overflow: hidden }
+#g1sun { position: absolute; top: 14%; right: 16%; width: 21%; aspect-ratio: 1; border-radius: 50%; background: #ffc366 }
+#g1arc0 { position: absolute; left: 5%; top: 25%; width: 62%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc1 { position: absolute; left: 8%; top: 30%; width: 56%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc2 { position: absolute; left: 11%; top: 35%; width: 50%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc3 { position: absolute; left: 14%; top: 40%; width: 44%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc4 { position: absolute; left: 17%; top: 45%; width: 38%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc5 { position: absolute; left: 20%; top: 50%; width: 32%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc6 { position: absolute; left: 23%; top: 55%; width: 26%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc7 { position: absolute; left: 26%; top: 60%; width: 20%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc8 { position: absolute; left: 29%; top: 65%; width: 14%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1arc9 { position: absolute; left: 32%; top: 70%; width: 8%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #126b60; transform: rotate(22deg) }
+#g1hill { position: absolute; width: 72%; height: 120%; right: -25%; top: 58%; border-radius: 50%; background: #126b60 }
+#g1panel { margin-top: 26px; border-radius: 18px; border: 1px solid #e4e3ec; background: white; padding: clamp(14px,2.1vw,30px); box-shadow: 0 4px 14px #20154106 }
+#g1heading { display: flex; align-items: center; gap: 10px; font-size: 20px; letter-spacing: -0.5px; font-weight: 680; margin: 0 0 20px }
+#g1marker { background: #126b60; height: 20px; width: 5px; border-radius: 4px }
+#g1scroll { overflow-x: auto; max-width: 100% }
+#table-project-4 { width: 100%; border-collapse: collapse; font-size: 14px; background: white }
+#iagnzz { background: #f8f8fb; min-height: 100vh; color: #211e36; font-family: Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size: 15px; line-height: 1.5 }
+#isqxgx { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 4vw; padding: 16px max(4vw, calc((100% - 1140px) / 2)); background: white; border-bottom: 1px solid #e6e5ee }
+#icrdwn { font-size: 24px; letter-spacing: -1px; margin: 0; font-weight: 750; display: flex; align-items: center; gap: 10px }
+#g2logo { width: 32px; height: 32px; border-radius: 11px; background: #5236b5; color: white; display: grid; place-items: center; font-size: 23px; line-height: 1 }
+#inu8v8 { display: flex; flex-wrap: wrap; gap: 4px }
+#icptux { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; color: #59596d }
+#icv4xa { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; color: #59596d }
+#iavso1 { padding: 9px clamp(9px,1.3vw,19px); border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; background: #eeeaff; color: #482aad }
+#imo7oi { display: none }
+#ihp1yu { width: 92%; max-width: 1140px; margin: 0 auto; padding: clamp(22px,3vw,46px) 0 60px }
+#g2banner { position: relative; overflow: hidden; border-radius: 22px; background: #ffe5d9; padding: clamp(24px,3.3vw,48px) }
+#g2copy { position: relative; z-index: 2; width: min(100%, max(235px, 63%)) }
+#g2over { font-size: 11px; font-weight: 750; letter-spacing: 2px; color: #a24131 }
+#i0l81h { margin: 12px 0 10px; font-size: clamp(29px,4vw,54px); line-height: 1.1; letter-spacing: -0.045em; font-weight: 720 }
+#io87lg { font-size: clamp(14px,1.25vw,17px); margin: 0; color: #49465d; max-width: 440px }
+#g2art { position: absolute; bottom: 0; right: 0; width: clamp(0px, calc(80% - 268px), 37%); height: 100%; overflow: hidden }
+#g2sun { position: absolute; top: 14%; right: 16%; width: 21%; aspect-ratio: 1; border-radius: 50%; background: #ed8768 }
+#g2arc0 { position: absolute; left: 5%; top: 25%; width: 62%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc1 { position: absolute; left: 8%; top: 30%; width: 56%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc2 { position: absolute; left: 11%; top: 35%; width: 50%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc3 { position: absolute; left: 14%; top: 40%; width: 44%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc4 { position: absolute; left: 17%; top: 45%; width: 38%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc5 { position: absolute; left: 20%; top: 50%; width: 32%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc6 { position: absolute; left: 23%; top: 55%; width: 26%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc7 { position: absolute; left: 26%; top: 60%; width: 20%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc8 { position: absolute; left: 29%; top: 65%; width: 14%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2arc9 { position: absolute; left: 32%; top: 70%; width: 8%; height: 130%; border-radius: 1000px 1000px 0 0; border: clamp(2px,0.42vw,7px) solid #a24131; transform: rotate(22deg) }
+#g2hill { position: absolute; width: 72%; height: 120%; right: -25%; top: 58%; border-radius: 50%; background: #a24131 }
+#g2panel { margin-top: 26px; border-radius: 18px; border: 1px solid #e4e3ec; background: white; padding: clamp(14px,2.1vw,30px); box-shadow: 0 4px 14px #20154106 }
+#g2heading { display: flex; align-items: center; gap: 10px; font-size: 20px; letter-spacing: -0.5px; font-weight: 680; margin: 0 0 20px }
+#g2marker { background: #a24131; height: 20px; width: 5px; border-radius: 4px }
+#g2scroll { overflow-x: auto; max-width: 100% }
+#table-user-5 { width: 100%; border-collapse: collapse; font-size: 14px; background: white }
+#i1iqzv { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 18px }
+#i0nf81 { border: 0; background: #5236b5; color: white; padding: 12px 18px; font-weight: 600; border-radius: 10px; cursor: pointer }
+#i0nf81-2 { border: 0; background: #5236b5; color: white; padding: 12px 18px; font-weight: 600; border-radius: 10px; cursor: pointer }
+#g2help { color: #58546d; font-size: 14px }
+main th { background: #f5f5fa; color: #57556c; text-align: left; padding: 14px; font-weight: 600; font-size: 13px }
+main td { padding: 18px 14px; border-bottom: 1px solid #eeedf4; color: #46435b }
+main tbody tr:hover { background: #faf9ff }
