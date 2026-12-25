@@ -31,6 +31,10 @@ function load(): Store {
   } catch { /* Private browsing may restrict storage. */ }
   return initial;
 }
+function recordName(row: Row) {
+  return row.title || row.name || row.first + " " + row.last + " (@" + row.username + ")";
+}
+
 const headers = {
   user: ["Name","Username","Email"],
   project: ["Title","Project ID","Status","Deadline"],
@@ -89,12 +93,12 @@ export function DemoDirectory({kind,heading,index}:{kind:Kind;heading:string;ind
     </div>
     <div className="records">
       <table aria-label={heading}>
-        <thead><tr>{headers[kind].map(h=><th key={h}>{h}</th>)}{kind!=="user" && <th>Actions</th>}</tr></thead>
+        <thead><tr>{headers[kind].map(h=><th key={h}>{h}</th>)}<th>Actions</th></tr></thead>
         <tbody>{rows.map(r=><tr key={r.id}>
           {kind==="user" ? <><td><span className="avatar">{r.first[0]}{r.last[0]}</span>{r.first} {r.last}</td><td>{r.username}</td><td>{r.email}</td></> :
            kind==="project" ? <><td>{r.title}</td><td>{r.id}</td><td><span className="pill" data-tone={r.status}>{r.status}</span></td><td>{date(r.deadline)}</td></> :
            <><td>{r.name}<span className="detail">{r.description}</span></td><td>{projectName(r)}</td><td><span className="pill" data-tone={r.type}>{r.type}</span></td><td>{date(r.start)}</td><td>{date(r.end)}</td></>}
-          {kind!=="user" && <td><button className="remove" aria-label={"Delete "+(r.title||r.name)} onClick={()=>open(r)}>Delete</button></td>}
+          <td><button className="remove" aria-label={"Delete "+recordName(r)} onClick={()=>open(r)}>Delete</button></td>
         </tr>)}</tbody>
       </table>
       {!rows.length && <p>{query?"No matches. Try another search.":"No "+kind+"s yet."}</p>}
@@ -103,7 +107,7 @@ export function DemoDirectory({kind,heading,index}:{kind:Kind;heading:string;ind
     <dialog ref={dialog} aria-labelledby="dialog-heading">
       <form onSubmit={submit} key={target?.id||"new"}>
         <h2 id="dialog-heading">{action}</h2>
-        {target ? <p>Delete “{target.name||target.title}”? {linked && "Linked appointments will remain as unassigned."}</p> :
+        {target ? <p>Delete “{recordName(target)}”? {linked && "Linked appointments will remain as unassigned."}</p> :
          kind==="user" ? <>
           <label>First name<input name="first" required/></label><label>Last name<input name="last" required/></label>
           <label>Username<input name="username" required/></label><label>Email<input name="email" type="email" required/></label>
